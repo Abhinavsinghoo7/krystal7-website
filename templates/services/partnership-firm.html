@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partnership Firm Registration | Krystal7 Consultants</title>
+    
+    <meta name="description" content="Register a Partnership Firm in India. Krystal7 handles the Partnership Deed and registration, offering a simple and flexible structure for small businesses and family ventures.">
+    <meta name="keywords" content="Partnership Firm, Partnership Deed, Partnership Registration, Indian Partnership Act 1932, Firm Registration, How to start a partnership, Business Partnership, Unlimited Liability, Partnership vs LLP, Small Business India">
+    <meta name="author" content="Krystal7 Consultants">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krystal7.com/services/partnership-firm-registration.html">
+    <meta property="og:title" content="Partnership Firm Registration | Krystal7 Consultants">
+    <meta property="og:description" content="The classic route for collaboration—simple, trusted, and familiar. We provide expert partnership firm registration and deed drafting services.">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/style.css') }}">
+</head>
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-panel-left"></div>
+        <div class="loader-panel-right"></div>
+        <div class="loader-content">
+            <div class="loader-company">KRYSTAL7</div>
+            <div class="loader-tagline">Business Solutions Made Simple</div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../images/logo.jpeg" alt="Krystal7 Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#about">About</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown d-none d-lg-block desktop-nav-item">
+                        <a class="nav-link dropdown-toggle active" href="#" id="servicesMegaMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="servicesMegaMenu">
+                            <div class="mega-menu-grid">
+                                <div class="mega-menu-column">
+                                    <h6>Incorporation</h6>
+                                    <a class="dropdown-item" href="private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                    <a class="dropdown-item" href="public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                    <a class="dropdown-item" href="llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                    <a class="dropdown-item" href="opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                    <a class="dropdown-item" href="section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                    <a class="dropdown-item" href="foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary in India</a>
+                                    <a class="dropdown-item" href="producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                    <a class="dropdown-item" href="partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                    <a class="dropdown-item" href="Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Registrations</h6>
+                                    <a class="dropdown-item" href="gst-registration.html"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                    <a class="dropdown-item" href="msme-registration.html"><i class="fas fa-industry"></i> MSME</a>
+                                    <a class="dropdown-item" href="FSSAI%20Registration.html"><i class="fas fa-utensils"></i> FSSAI</a>
+                                    <a class="dropdown-item" href="epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                    <a class="dropdown-item" href="ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                    <a class="dropdown-item" href="Import%20Export%20Code%20(IEC).html"><i class="fas fa-globe-asia"></i> IEC</a>
+                                    <a class="dropdown-item" href="trademark-registration.html"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                    <a class="dropdown-item" href="Professional%20Tax%20(PT)%20Registration.html"><i class="fas fa-store"></i> PT</a>
+                                    <a class="dropdown-item" href="80g-12a-registration.html"><i class="fas fa-hand-holding-heart"></i> 80G and 12AA</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Changes</h6>
+                                    <a class="dropdown-item" href="director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                    <a class="dropdown-item" href="Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                    <a class="dropdown-item" href="Change%20in%20Business%20Activity.html"><i class="fas fa-briefcase"></i> Change in Business Activity</a>
+                                    <a class="dropdown-item" href="%22Increase%20in%20authorized%20capita.HTML%22"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                    <a class="dropdown-item" href="Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                    <a class="dropdown-item" href="Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                    <a class="dropdown-item" href="Company%20Dormancy.html"><i class="fas fa-bed"></i> Company Dormancy</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Compliances</h6>
+                                    <a class="dropdown-item" href="Provident%20Fund.html"><i class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-building"></i> Compliances for Companies</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-handshake"></i> Compliances for LLPs</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-file-invoice"></i> Income Tax Returns</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-globe"></i> FEMA Compliances</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-book"></i> Accounting and Bookkeeping</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Other Services</h6>
+                                    <a class="dropdown-item" href="startup%20india.html"><i class="fas fa-rocket"></i> Startup India</a>
+                                    <a class="dropdown-item" href="fpomark.html"><i class="fas fa-leaf"></i> FPO Mark</a>
+                                    <a class="dropdown-item" href="shops-establishments.html"><i class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                    <a class="dropdown-item" href="Funding%20Advisory.html"><i class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                    <a class="dropdown-item" href="cpan.html"><i class="fas fa-id-card"></i> CPAN</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+    
+                    <li class="nav-item d-lg-none mobile-accordion">
+                         <div class="accordion" id="services-accordion-main">
+                             <div class="accordion-item">
+                                 <h2 class="accordion-header" id="heading-services">
+                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-services" aria-expanded="false" aria-controls="collapse-services">
+                                         Services
+                                     </button>
+                                 </h2>
+                                 <div id="collapse-services" class="accordion-collapse collapse" aria-labelledby="heading-services" data-bs-parent="#services-accordion-main">
+                                     <div class="accordion-body-nested">
+                                         <div class="accordion" id="services-accordion-level2">
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-incorporation">Incorporation</button></h2>
+                                                 <div id="collapse-incorporation" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                                         <a class="dropdown-item" href="public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                                         <a class="dropdown-item" href="llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                                         <a class="dropdown-item" href="opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                                         <a class="dropdown-item" href="section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                                         <a class="dropdown-item" href="foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary</a>
+                                                         <a class="dropdown-item" href="producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                                         <a class="dropdown-item" href="partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                                         <a class="dropdown-item" href="Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-registrations">Business Registrations</button></h2>
+                                                 <div id="collapse-registrations" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="gst-registration.html"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                                         <a class="dropdown-item" href="msme-registration.html"><i class="fas fa-industry"></i> MSME</a>
+                                                         <a class="dropdown-item" href="FSSAI%20Registration.html"><i class="fas fa-utensils"></i> FSSAI</a>
+                                                         <a class="dropdown-item" href="epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                                         <a class="dropdown-item" href="ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                                         <a class="dropdown-item" href="Import%20Export%20Code%20(IEC).html"><i class="fas fa-globe-asia"></i> IEC</a>
+                                                         <a class="dropdown-item" href="trademark-registration.html"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                                         <a class="dropdown-item" href="Professional%20Tax%20(PT)%20Registration.html"><i class="fas fa-store"></i> PT</a>
+                                                         <a class="dropdown-item" href="80g-12a-registration.html"><i class="fas fa-hand-holding-heart"></i> 80G & 12AA</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-changes">Business Changes</button></h2>
+                                                 <div id="collapse-changes" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                                         <a class="dropdown-item" href="Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                                         <a class="dropdown-item" href="Change%20in%20Business%20Activity.html"><i class="fas fa-briefcase"></i> Change in Business Activity</a>
+                                                         <a class="dropdown-item" href="%22Increase%20in%20authorized%20capita.HTML%22"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                                         <a class="dropdown-item" href="Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                                         <a class="dropdown-item" href="Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                                         <a class="dropdown-item" href="Company%20Dormancy.html"><i class="fas fa-bed"></i> Company Dormancy</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-compliances">Compliances & More</button></h2>
+                                                 <div id="collapse-compliances" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="Provident%20Fund.html"><i class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                                         <a class="dropdown-item" href="startup%20india.html"><i class="fas fa-rocket"></i> Startup India</a>
+                                                         <a class="dropdown-item" href="fpomark.html"><i class="fas fa-leaf"></i> FPO Mark</a>
+                                                         <a class="dropdown-item" href="shops-establishments.html"><i class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                                         <a class="dropdown-item" href="Funding%20Advisory.html"><i class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                                         <a class="dropdown-item" href="cpan.html"><i class="fas fa-id-card"></i> CPAN</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </li>
+    
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html#get-in-touch">Contact</a>
+                    </li>
+                </ul>
+                <a href="#register" class="btn btn-accent1 d-none d-lg-inline-block">Get Started</a>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero" id="hero">
+            <canvas class="particle-canvas" id="particleCanvas"></canvas>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <span class="hero-badge">Partnership Firm Registration</span>
+                        <h1>The Classic Route for Collaboration:<br><span style="color: var(--accent1);">Simple, Trusted, and Familiar.</span></h1>
+                        <p class="lead">For small businesses, family ventures, and professional collaborations, the Partnership Firm is a time-tested structure. It offers simplicity, flexibility, and minimal compliance—letting you focus purely on your business.</p>
+                        <a href="#form-section" class="btn btn-accent1">Form Your Partnership <i class="fas fa-arrow-right ms-2"></i></a>
+                        
+                        <div class="hero-trust-points">
+                            <span><i class="fas fa-check-circle"></i> Easy to Start</span>
+                            <span><i class="fas fa-check-circle"></i> Low Compliance</span>
+                            <span><i class="fas fa-check-circle"></i> Flexible Management</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section foundation-section" id="understanding">
+            <div class="foundation-bg"></div>
+            <div class="container">
+                <div class="foundation-header animate-up">
+                    <span class="section-badge">The Foundation</span>
+                    <h2 class="section-title">Why a Partnership Firm Still Makes Sense</h2>
+                    <p class="foundation-subtitle">Governed by the Indian Partnership Act, 1932, this structure is defined by its core document: the Partnership Deed. This legal agreement outlines everything—profit sharing, partner roles, and business rules—making it a transparent and straightforward way to collaborate.</p>
+                </div>
+                
+                <div class="row g-5">
+                    <div class="col-lg-6 animate-up animate-delay-200">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-lightbulb"></i></div>
+                            <h3 class="card-title-enhanced">Strategic Edge</h3>
+                            <p class="card-description-enhanced">The simplicity of a Partnership Firm offers distinct advantages.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-rocket"></i><span><strong>Quick & Easy Setup:</strong> Start your business in just a few days with minimal paperwork.</span></li>
+                                <li><i class="fas fa-handshake"></i><span><strong>Total Flexibility:</strong> The Partnership Deed gives you complete freedom to define roles and profit shares.</span></li>
+                                <li><i class="fas fa-file-alt"></i><span><strong>Low Compliance:</strong> No mandatory annual filings or complex board meetings required.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 animate-up animate-delay-400">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-exclamation-triangle"></i></div>
+                            <h3 class="card-title-enhanced">Operational Realities</h3>
+                             <p class="card-description-enhanced">It’s crucial to understand the limitations before you start.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-user-shield"></i><span><strong>Unlimited Liability:</strong> Your personal assets are not protected from business debts.</span></li>
+                                <li><i class="fas fa-building"></i><span><strong>No Separate Legal Entity:</strong> The firm and its partners are considered one and the same in the eyes of the law.</span></li>
+                                <li><i class="fas fa-users"></i><span><strong>Transfer of Interest:</strong> Ownership cannot be transferred without the consent of all other partners.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section" id="process" style="background: white;">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Our Process</span>
+                    <h2 class="section-title">The Partnership Registration Roadmap</h2>
+                    <p class="lead text-muted">A clear, four-step path to formalizing your partnership.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon"><i class="fas fa-file-signature"></i></div>
+                            <h4 class="card-title">Partnership Deed Drafting</h4>
+                            <p class="card-description">We draft a comprehensive Partnership Deed based on your needs, covering capital, profit sharing, and partner roles.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon"><i class="fas fa-stamp"></i></div>
+                            <h4 class="card-title">Notarization</h4>
+                            <p class="card-description">The deed is printed on stamp paper and notarized to make it a legally enforceable document.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon"><i class="fas fa-id-card-alt"></i></div>
+                            <h4 class="card-title">PAN & TAN Application</h4>
+                            <p class="card-description">We apply for the firm's dedicated PAN and TAN, essential for all tax-related matters.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon"><i class="fas fa-university"></i></div>
+                            <h4 class="card-title">Bank Account Opening</h4>
+                            <p class="card-description">Using the registered deed and PAN, you can now open a current account in the firm’s name.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="register-section" id="form-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 text-center text-content animate-up">
+                        <span class="section-badge" style="color: white; border-color: rgba(255,255,255,0.3); background: rgba(255,255,255,0.1);">Start Your Partnership</span>
+                        <h2 class="section-title text-white">Let’s Formalize Your Venture</h2>
+                        <p class="lead text-white mb-4">Launch your partnership with a solid legal foundation. Krystal7 ensures your Partnership Deed is robust and your firm is ready for business.</p>
+                        
+                        <div class="simple-benefits mb-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-file-alt text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Custom Deed</strong><br>Tailored for You</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-clock text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Quick Process</strong><br>Ready in Days</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-user-tie text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Expert Support</strong><br>Full Guidance</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="simple-cta">
+                            <p class="text-light mb-3">
+                                <strong>Submit your details for a free consultation.</strong>
+                            </p>
+                            <p class="text-white-50">
+                               Build your business together, the right way!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 animate-up">
+                        <div class="register-form" id="register">
+                            <iframe src="https://forms.zohopublic.in/infokrys1/form/LeadstoCRM/formperma/HLbQOLquMu1GELGnmuqqMeblT8mw570Zgz3rbLG1YU8"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section faq-section" id="faq">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Questions Answered</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="lead text-muted">Your questions about Partnership Firms, answered.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 animate-up">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                                        1. Is registration of a Partnership Firm mandatory?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        No, registration with the Registrar of Firms is optional. However, an unregistered firm cannot sue third parties, making registration highly recommended for legal protection.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                        2. What is the main difference between a Partnership and an LLP?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The key difference is liability. In a Partnership Firm, partners have unlimited liability. In an LLP, partners' liability is limited to their capital contribution.
+                                    </div>
+                                </div>
+                            </div>
+							<div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                        3. How many partners can a firm have?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        A partnership must have a minimum of two partners. The maximum number is generally 50 for most business activities.
+                                    </div>
+                                </div>
+                            </div>
+							<div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                        4. How is a Partnership Firm taxed?
+                                    </button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The profits of a partnership firm are taxed at a flat rate of 30% (plus surcharge and cess). The profits distributed to partners are then exempt from tax in their individual hands.
+                                    </div>
+                                </div>
+                            </div>
+							<div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                        5. What happens if a partner leaves or dies?
+                                    </button>
+                                </h2>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Unless the Partnership Deed specifies otherwise, the firm is dissolved upon the death, retirement, or insolvency of a partner. This highlights the importance of a well-drafted deed.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <img src="../images/l1.jpeg" alt="Krystal7 Footer Logo" class="footer-logo">
+                    <p class="footer-about">Krystal7 Consultants provides expert business solutions, from incorporation to full compliance, helping your venture succeed seamlessly.</p>
+                    <div class="footer-social-icons mt-4">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="../index.html#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="../index.html#pricing">Pricing</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Services</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="gst-registration.html">GST Registration</a></li>
+                            <li><a href="private-limited-company.html">Company Incorporation</a></li>
+                            <li><a href="#">Trademark Registration</a></li>
+                            <li><a href="#">Accounting Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Contact Info</h5>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-map-marker-alt me-3"></i> Sector 85, Gurugram, Haryana, 122004</li>
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-phone-alt me-3"></i> 9973830035</li>
+                            <li class="d-flex align-items-center"><i class="fas fa-envelope me-3"></i> business@krystal7.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 pt-4" style="border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p class="text-muted">&copy; 2025 Krystal7. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="{{ url_for('static', filename='assets/js/main.js') }}"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const isMobile = window.matchMedia('(max-width: 991px)').matches;
+            
+            // Loader
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.classList.add('loaded');
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 300);
+            }, 800);
+        });
+    </script>
+</body>
+</html>

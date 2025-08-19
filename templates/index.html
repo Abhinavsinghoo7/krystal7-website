@@ -1,0 +1,2645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Solutions - Professional Services</title>
+
+    <meta name="description" content="Krystal7 offers financial consulting and comprehensive business solutions, including company registration, GST filing, and compliance services, turning your business dreams into reality with crystal clarity.">
+    <meta name="keywords" content="financial consulting, business solutions, company registration India, GST filing services, business compliance solutions, Krystal7 consultants, Private Limited Company, Public Limited Company, Limited Liability Partnership, One Person Company, Section 8 Company, Foreign Subsidiary India, Producer Company, Partnership Firm, Sole Proprietorship, Crystal Clarity, Business Dream">
+    <meta name="author" content="Krystal7 Consultants">
+
+    <meta property="og:title" content="Krystal7 - Where Every Business Dream Finds Crystal Clarity">
+    <meta property="og:description" content="Krystal7 offers financial consulting and comprehensive business solutions, including company registration, GST filing, and compliance services, turning your business dreams into reality with crystal clarity.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80">
+    <meta property="og:url" content="YOUR_WEBSITE_URL_HERE">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Krystal7 Consultants">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Krystal7 - Where Every Business Dream Finds Crystal Clarity">
+    <meta name="twitter:description" content="Krystal7 offers financial consulting and comprehensive business solutions, including company registration, GST filing, and compliance services, turning your business dreams into reality with crystal clarity.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80">
+    <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #02152C;
+            --text: #FFFFFF;
+            --accent1: #FF7F27;
+            --accent2: #175333;
+            --light-bg: #F8F9FA;
+            --dark-text: #212529;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-text);
+            overflow-x: hidden;
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+
+        body.mobile-nav-active {
+            overflow: hidden;
+            position: fixed;
+            width: 100%;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .bg-primary {
+            background-color: var(--primary) !important;
+        }
+
+        .text-accent1 {
+            color: var(--accent1);
+        }
+
+        .bg-accent2 {
+            background-color: var(--accent2);
+        }
+
+        .bg-light-custom {
+            background-color: var(--light-bg);
+        }
+
+        .btn-accent1 {
+            background-color: var(--accent1);
+            color: white;
+            border: none;
+            font-weight: 600;
+            padding: 12px 25px;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+
+        .btn-accent1:hover {
+            background-color: #e66a1a;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 127, 39, 0.2);
+        }
+
+        /* === FIXED Loader CSS === */
+        .loader-wrapper {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .loader-wrapper.loaded {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .loader-content {
+            text-align: center;
+            z-index: 10000;
+            position: relative;
+        }
+
+        .loader-company {
+            color: white;
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            margin-bottom: 10px;
+            opacity: 0;
+            filter: blur(5px);
+            transform: translateY(20px);
+            animation: text-focus-in 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.3s forwards;
+        }
+
+        .loader-tagline {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.1rem;
+            font-weight: 400;
+            font-style: italic;
+            letter-spacing: 2px;
+            opacity: 0;
+            filter: blur(5px);
+            transform: translateY(20px);
+            animation: text-focus-in 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.6s forwards;
+        }
+
+        @keyframes text-focus-in {
+            to {
+                opacity: 1;
+                filter: blur(0);
+                transform: translateY(0);
+            }
+        }
+
+        .loader-panel-left, .loader-panel-right {
+            position: absolute;
+            top: 0;
+            width: 51%;
+            height: 100%;
+            background: var(--primary);
+            z-index: 9998;
+            transition: transform 1.2s cubic-bezier(0.86, 0, 0.07, 1);
+        }
+        .loader-panel-left {
+            left: 0;
+        }
+        .loader-panel-right {
+            right: 0;
+        }
+
+        .loader-wrapper.loaded .loader-panel-left {
+            transform: translateX(-100%);
+        }
+        .loader-wrapper.loaded .loader-panel-right {
+            transform: translateX(100%);
+        }
+
+        .loader-wrapper.loaded .loader-content {
+            opacity: 0;
+            transition: opacity 0.3s ease-out;
+        }
+
+        @media (max-width: 768px) {
+            .loader-company {
+                font-size: 2rem;
+            }
+            .loader-tagline {
+                font-size: 1rem;
+            }
+        }
+        
+        /* === NAVBAR STYLES START - UPDATED === */
+        .navbar {
+            padding: 1rem 0;
+            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+            background-color: transparent !important;
+            border-bottom: 1px solid transparent;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1050;
+        }
+
+        .navbar.scrolled {
+            background-color: rgba(10, 25, 47, 0.95) !important;
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 0.5rem 0;
+            box-shadow: 0 10px 30px -10px rgba(2, 12, 27, 0.7);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .navbar-brand img {
+            height: 60px;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 1060;
+        }
+
+        .navbar.scrolled .navbar-brand img {
+            height: 50px;
+        }
+
+        .nav-link {
+            color: rgba(255, 255, 255, 0.7) !important;
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+            padding: 0.8rem 1rem !important;
+            transition: all 0.3s ease;
+            z-index: 1;
+            background: none;
+        }
+
+        .nav-link.active, .nav-link:hover {
+            color: var(--text) !important;
+        }
+
+        /* Desktop Mega Menu */
+        .desktop-nav-item {
+            position: relative;
+            margin: 0 0.5rem;
+        }
+        
+        .desktop-nav-item .nav-link:before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 100%;
+            height: 100%;
+            background-color: var(--accent1);
+            border-radius: 30px;
+            transform: translate(-50%, -50%) scale(0);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+            z-index: -1;
+        }
+
+        .desktop-nav-item .nav-link:hover:before,
+        .desktop-nav-item .nav-link.active:before {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 1;
+        }
+        
+        .desktop-nav-item .nav-link.active {
+            color: var(--text) !important;
+        }
+        
+        .dropdown-menu.mega-menu {
+            width: 1250px; 
+            max-width: 95vw;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #fff;
+            border: none;
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            margin-top: 1rem !important;
+            opacity: 0;
+            visibility: hidden;
+            display: block;
+            transform-origin: top center;
+            transition: all 0.3s ease-in-out;
+            transform: translateX(-50%) translateY(20px);
+            position: absolute;
+            z-index: 1055;
+        }
+        
+        .desktop-nav-item.dropdown:hover .dropdown-menu.mega-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .mega-menu-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 2rem;
+        }
+        
+        .mega-menu-column h6 {
+            font-size: 0.9rem; color: var(--primary); font-weight: 600; margin-bottom: 1rem;
+            text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center;
+            padding-bottom: 0.5rem; border-bottom: 1px solid #eee;
+        }
+
+        .mega-menu-column .dropdown-item {
+            color: #555; padding: 0.4rem 0; border-radius: 6px; font-size: 0.9rem;
+            transition: all 0.2s ease; display: flex; align-items: center;
+        }
+        
+        .mega-menu-column .dropdown-item i {
+            color: var(--accent1); opacity: 0.6; margin-right: 0.75rem;
+            width: 20px; text-align: center; transition: all 0.2s ease;
+        }
+
+        .mega-menu-column .dropdown-item:hover {
+            color: var(--accent1); background: none; transform: translateX(5px);
+        }
+        .mega-menu-column .dropdown-item:hover i { opacity: 1; }
+
+        /* Mobile Navbar & Overlay - UPDATED */
+        .navbar-overlay {
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 0.6); 
+            z-index: 1045; 
+            opacity: 0;
+            visibility: hidden; 
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            backdrop-filter: blur(3px);
+            -webkit-backdrop-filter: blur(3px);
+        }
+
+        body.mobile-nav-active .navbar-overlay {
+            opacity: 1; 
+            visibility: visible;
+        }
+        
+        .navbar-toggler {
+            border: none; 
+            padding: 0; 
+            position: relative; 
+            width: 28px;
+            height: 22px; 
+            z-index: 1060;
+            background: transparent;
+        }
+        .navbar-toggler:focus { 
+            box-shadow: none; 
+        }
+
+        .navbar-toggler .line {
+            display: block; 
+            width: 100%; 
+            height: 2px; 
+            background-color: white;
+            border-radius: 2px; 
+            position: absolute; 
+            left: 0; 
+            transition: all 0.3s ease-in-out;
+        }
+        .navbar-toggler .line1 { top: 0; }
+        .navbar-toggler .line2 { top: 50%; transform: translateY(-50%); }
+        .navbar-toggler .line3 { bottom: 0; }
+
+        .navbar-toggler[aria-expanded="true"] .line1 { 
+            top: 50%; 
+            transform: translateY(-50%) rotate(45deg); 
+        }
+        .navbar-toggler[aria-expanded="true"] .line2 { 
+            opacity: 0; 
+        }
+        .navbar-toggler[aria-expanded="true"] .line3 { 
+            bottom: 50%; 
+            transform: translateY(50%) rotate(-45deg); 
+        }
+
+        @media (max-width: 1199.98px) {
+            .dropdown-menu.mega-menu { width: 95vw; }
+            .nav-link { margin: 0 0.2rem; font-size: 1rem; padding: 8px 10px !important; }
+        }
+
+        /* FIXED MOBILE NAVBAR STYLES */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                position: fixed; 
+                top: 0; 
+                right: -100%; 
+                width: 85%; 
+                max-width: 380px;
+                height: 100vh; 
+                height: 100dvh; /* For better mobile browser support */
+                padding: 6rem 2rem 2rem; 
+                background: linear-gradient(135deg, var(--primary) 0%, rgba(2, 21, 44, 0.98) 100%);
+                box-shadow: -15px 0 40px rgba(0,0,0,0.3); 
+                transition: right 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+                z-index: 1055; 
+                overflow-y: auto; 
+                overflow-x: hidden;
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border-left: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            
+            .navbar-collapse.show { 
+                right: 0; 
+            }
+            
+            .navbar-nav { 
+                align-items: flex-start; 
+                width: 100%;
+            }
+            
+            .nav-item { 
+                width: 100%; 
+                margin: 0.3rem 0; 
+            }
+            
+            .nav-link { 
+                padding: 0.75rem 0 !important; 
+                font-size: 1.1rem;
+                color: rgba(255, 255, 255, 0.8) !important;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                width: 100%;
+            }
+            
+            .nav-link:hover,
+            .nav-link.active {
+                color: var(--accent1) !important;
+                background-color: rgba(255, 127, 39, 0.1);
+                border-radius: 8px;
+                border-bottom-color: var(--accent1);
+            }
+            
+            /* MOBILE ACCORDION STYLES - FIXED */
+            .mobile-accordion .nav-link.dropdown-toggle::after { display: none; }
+            .mobile-accordion .accordion-item { 
+                background-color: transparent; 
+                border: none; 
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+                margin-bottom: 0.5rem;
+            }
+            .mobile-accordion .accordion-item:last-child { border-bottom: none; }
+            .mobile-accordion .accordion-header { margin-bottom: 0; }
+            .mobile-accordion .accordion-button {
+                background-color: transparent; 
+                color: rgba(255, 255, 255, 0.8);
+                font-size: 1.1rem; 
+                padding: 0.75rem 0; 
+                font-weight: 500;
+                box-shadow: none; 
+                width: 100%; 
+                text-align: left;
+                border: none;
+                border-radius: 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+            .mobile-accordion .accordion-button:not(.collapsed) { 
+                color: var(--accent1);
+                background-color: rgba(255, 127, 39, 0.1);
+                border-radius: 8px;
+            }
+            .mobile-accordion .accordion-button::after {
+                filter: brightness(0) invert(1); opacity: 0.7;
+                background-size: 1.1rem;
+            }
+            .mobile-accordion .accordion-button:not(.collapsed)::after { 
+                opacity: 1; 
+                filter: none;
+            }
+            .mobile-accordion .accordion-collapse { border: 0; }
+            .mobile-accordion .accordion-body-nested { 
+                padding: 0.5rem 0 1rem 1rem; 
+                background-color: rgba(255, 255, 255, 0.05);
+                border-radius: 8px;
+                margin-top: 0.5rem;
+            }
+            .mobile-accordion .accordion-body-nested .dropdown-item {
+                color: rgba(255,255,255,0.7); 
+                padding: 0.6rem 0; 
+                font-size: 0.95rem;
+                display: flex; 
+                align-items: center;
+                border-bottom: none;
+                transition: all 0.3s ease;
+            }
+            .mobile-accordion .dropdown-item:hover { 
+                color: var(--text); 
+                background-color: rgba(255,255,255,0.1); 
+                transform: none;
+                border-radius: 6px;
+                padding-left: 0.5rem;
+            }
+            .mobile-accordion .dropdown-item i { 
+                color: var(--accent1); 
+                opacity: 0.7; 
+                width: 25px; 
+                margin-right: 0.75rem; 
+                text-align: center; 
+            }
+            .mobile-accordion .dropdown-item:hover i { opacity: 1; }
+            
+            .navbar-brand {
+                z-index: 1060;
+                position: relative;
+            }
+        }
+
+        /* Additional small screen fixes */
+        @media (max-width: 575.98px) {
+            .navbar-collapse {
+                width: 90%;
+                max-width: none;
+                padding: 5rem 1.5rem 2rem;
+            }
+            
+            .navbar-brand img {
+                height: 45px;
+            }
+            
+            .navbar.scrolled .navbar-brand img {
+                height: 40px;
+            }
+        }
+        /* === NAVBAR STYLES END === */
+
+        .hero {
+            background: linear-gradient(rgba(2, 21, 44, 0.9), rgba(2, 21, 44, 0.9)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 180px 0 120px;
+            position: relative;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--light-bg);
+            transform: skewY(-3deg);
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero .lead {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+        }
+
+        .hero-img {
+            position: relative;
+            z-index: 2;
+            border-radius: 10px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: all 0.5s;
+        }
+
+        .hero-img:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        .section-title {
+            position: relative;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -15px;
+            width: 80px;
+            height: 4px;
+            background: var(--accent1);
+            border-radius: 2px;
+        }
+
+        .section-title.text-white:after {
+            background: var(--text);
+        }
+
+        .services-section {
+            padding: 80px 0;
+            background-color: white;
+            position: relative;
+        }
+
+        .services-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            opacity: 0.03;
+            background-image:  
+                radial-gradient(circle at 30% 70%, var(--accent1) 0%, transparent 20%),
+                radial-gradient(circle at 70% 30%, var(--accent2) 0%, transparent 20%);
+        }
+
+        .services-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;  
+            position: relative;
+            z-index: 2;
+            perspective: 1000px;
+        }
+
+        .service-item {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border: 1px solid #eee;
+            position: relative;
+            text-align: center;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transform-style: preserve-3d;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .service-item:hover {
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon-fa {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--accent1);
+            transition: all 0.3s ease;
+        }
+
+        .service-item:hover .service-icon-fa {
+            transform: scale(1.1) translateY(-5px);
+            color: var(--accent2);
+        }
+
+        .service-title {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .service-item:hover .service-title {
+            color: var(--accent1);
+        }
+
+        .service-description {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            flex-grow: 1;
+            line-height: 1.6;
+        }
+
+        .service-link {
+            color: var(--accent1);
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8px 20px;
+            border-radius: 25px;
+            border: 2px solid var(--accent1);
+        }
+
+        .service-link:hover {
+            background: var(--accent1);
+            color: white;
+            border-color: var(--accent1);
+        }
+
+        .service-link i {
+            margin-left: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .service-link:hover i {
+            transform: translateX(5px);
+        }
+
+        .why-choose-us {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+            position: relative;
+        }
+
+        .why-choose-us .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .why-choose-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            opacity: 0.03;
+            background-image:  
+                radial-gradient(circle at 20% 30%, var(--accent1) 0%, transparent 20%),
+                radial-gradient(circle at 80% 70%, var(--accent2) 0%, transparent 20%);
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            z-index: 1;
+            border: 1px solid rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        .feature-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent2) 100%);
+            opacity: 0;
+            z-index: -1;
+            transition: all 0.5s ease;
+            border-radius: 16px;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            color: white;
+        }
+
+        .feature-card:hover:before {
+            opacity: 1;
+        }
+
+        .feature-card:hover .feature-icon {
+            background: white;
+            color: var(--accent1);
+            transform: rotateY(180deg);
+        }
+
+        .feature-card:hover .feature-title,
+        .feature-card:hover .feature-text {
+            color: white;
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 25px;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .feature-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+            transition: all 0.3s;
+        }
+
+        .feature-text {
+            color: #666;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .blog-section {
+            padding: 100px 0;
+            background-color: white;
+            position: relative;
+        }
+        .blog-scroller {
+            overflow: hidden;
+            -webkit-mask-image: linear-gradient(to right, transparent, white 10%, white 90%, transparent);
+            mask-image: linear-gradient(to right, transparent, white 10%, white 90%, transparent);
+            position: relative;
+        }
+        .blog-container {
+            display: flex;
+            gap: 30px;
+            padding-bottom: 20px;
+        }
+        .blog-scroller:hover .blog-container {
+            animation-play-state: paused;
+        }
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(var(--scroll-end));  
+            }
+        }
+        .blog-card {
+            flex: 0 0 350px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .blog-img-container {
+            position: relative;
+            overflow: hidden;
+            height: 250px;
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.5s;
+        }
+
+        .blog-card:hover .blog-img {
+            transform: scale(1.05);
+        }
+
+        .blog-date {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--accent1);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .blog-content {
+            padding: 30px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+            color: var(--primary);
+        }
+
+        .blog-card:hover .blog-title {
+            color: var(--accent1);
+        }
+
+        .blog-excerpt {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 1rem;
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .blog-link {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+
+        .blog-link:hover {
+            color: var(--accent1);
+        }
+
+        .blog-link i {
+            margin-left: 8px;
+            transition: all 0.3s;
+        }
+
+        .blog-link:hover i {
+            transform: translateX(5px);
+        }
+
+        .stats-section {
+            padding: 100px 0;
+            color: white;
+            position: relative;
+            background: linear-gradient(135deg, #02152c, #175333, #010a14, #ff7f27);
+            background-size: 400% 400%;
+            animation: gradient-animation 20s ease infinite;
+            overflow: hidden;
+        }
+        @keyframes gradient-animation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .stars, .stars2, .stars3 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+        }
+        .stars {
+            background-image: radial-gradient(2px 2px at 20px 30px, #eee, rgba(0,0,0,0)), radial-gradient(2px 2px at 40px 70px, #fff, rgba(0,0,0,0)), radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)), radial-gradient(2px 2px at 90px 40px, #fff, rgba(0,0,0,0)), radial-gradient(2px 2px at 130px 80px, #fff, rgba(0,0,0,0)), radial-gradient(2px 2px at 160px 120px, #ddd, rgba(0,0,0,0));
+            background-repeat: repeat;
+            background-size: 200px 200px;
+            animation: zoom 15s infinite;
+            opacity: 0;
+        }
+        .stars2 {
+            background-image: radial-gradient(1px 1px at 10px 90px, #eee, rgba(0,0,0,0)), radial-gradient(1px 1px at 80px 180px, #fff, rgba(0,0,0,0)), radial-gradient(2px 2px at 60px 30px, #ddd, rgba(0,0,0,0));
+            background-repeat: repeat;
+            background-size: 300px 300px;
+            animation: zoom 25s infinite;
+            opacity: 0;
+        }
+        .animate-up.show .stars, .animate-up.show .stars2 {
+            opacity: 0.6;
+            transition: opacity 2s ease-in-out;
+        }
+        @keyframes zoom {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-item {
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border-radius: 12px;
+            transition: all 0.3s;
+            border-top: 3px solid transparent;
+        }
+
+        .stat-item:hover {
+            transform: scale(1.05) translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            border-top-color: var(--accent1);
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: var(--accent1);
+            margin-bottom: 15px;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover .stat-icon {
+            transform: scale(1.2) rotate(-10deg);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: white;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .pricing-section {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+            position: relative;
+        }
+
+        .pricing-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            opacity: 0.03;
+            background-image:  
+                radial-gradient(circle at 30% 30%, var(--accent1) 0%, transparent 20%),
+                radial-gradient(circle at 70% 70%, var(--accent2) 0%, transparent 20%);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .pricing-card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0,0,0,0.05);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: visible;
+        }
+
+        .pricing-card .pricing-features {
+            flex-grow: 1;
+        }
+
+        .pricing-card:hover,
+        .pricing-card:active {
+            transform: none;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .pricing-card:before {
+            display: none;
+        }
+
+        .pricing-card:hover .pricing-title,
+        .pricing-card:hover .pricing-features li,
+        .pricing-card:hover .pricing-price,
+        .pricing-card:hover .pricing-period,
+        .pricing-card:active .pricing-title,
+        .pricing-card:active .pricing-features li,
+        .pricing-card:active .pricing-price,
+        .pricing-card:active .pricing-period {
+            color: inherit;
+        }
+
+        .pricing-card:hover .pricing-btn,
+        .pricing-card:active .pricing-btn {
+            border-color: var(--accent1);
+            background-color: transparent;
+            color: var(--accent1);
+        }
+
+        .pricing-card:hover .pricing-features li:before,
+        .pricing-card:active .pricing-features li:before {
+            color: var(--accent1);
+        }
+
+        .pricing-card.popular {
+            border: 2px solid var(--accent1);
+            transform: none;
+        }
+
+        .pricing-card.popular:hover,
+        .pricing-card.popular:active {
+            transform: none;
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -18px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent1);
+            color: white;
+            padding: 6px 20px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            z-index: 10;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .pricing-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .pricing-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--accent1);
+        }
+
+        .pricing-period {
+            font-size: 0.855rem;
+            color: #666;
+            font-weight: 400;
+        }
+
+        .pricing-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features li {
+            margin-bottom: 10px;
+            padding-left: 25px;
+            position: relative;
+            color: #666;
+        }
+
+        .pricing-features li:before {
+            content: '\f00c';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--accent1);
+        }
+
+        .pricing-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 2px solid var(--accent1);
+            color: var(--accent1);
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s;
+            width: 100%;
+            text-align: center;
+            background: transparent;
+        }
+
+        .pricing-btn:hover {
+            background: var(--accent1);
+            color: white;
+        }
+
+        .brands-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+
+        .brand-logo {
+            filter: grayscale(100%);
+            opacity: 0.6;
+            transition: all 0.4s;
+            height: 60px;
+            margin: 20px;
+            padding: 10px;
+            object-fit: contain;
+        }
+
+        .brand-logo:hover {
+            filter: grayscale(0);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .get-in-touch {
+            padding: 100px 0;
+            background-color: var(--light-bg);
+        }
+
+        .office-card {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            height: 100%;
+        }
+
+        .office-title {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--primary);
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .office-title:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--accent1);
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            font-size: 1.2rem;
+            color: var(--accent1);
+            margin-right: 15px;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 127, 39, 0.1);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-content h5 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+
+        .info-content p {
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .social-link:hover {
+            background: var(--accent1);
+            transform: translateY(-3px);
+            color: white;
+        }
+
+        .success-stories {
+            padding: 100px 0;
+            background-color: var(--primary);
+            color: white;
+            position: relative;
+        }
+
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 40px 30px;
+            height: 100%;
+            position: relative;
+            transition: all 0.3s;
+            border-left: 4px solid transparent;
+        }
+
+        .testimonial-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-left-color: var(--accent1);
+            transform: translateY(-5px);
+        }
+
+        .testimonial-card .quote {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-style: italic;
+            position: relative;
+        }
+
+        .testimonial-card .quote:before {
+            content: '"';
+            font-size: 4rem;
+            color: rgba(255, 255, 255, 0.1);
+            position: absolute;
+            top: -20px;
+            left: -15px;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-card .author {
+            font-weight: 600;
+            color: var(--accent1);
+            margin-bottom: 5px;
+        }
+
+        .testimonial-card .position {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .testimonial-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent1);
+            margin-right: 15px;
+        }
+
+        .register-section {
+            padding: 100px 0;
+            background: linear-gradient(rgba(23, 83, 51, 0.9), rgba(23, 83, 51, 0.9)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            position: relative;
+        }
+
+        .register-section:before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--light-bg);
+            transform: skewY(3deg);
+            z-index: 1;
+        }
+
+        .register-section:after {
+            content: '';
+            position: absolute;
+            bottom: -50px;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: var(--light-bg);
+            transform: skewY(3deg);
+            z-index: 1;
+        }
+
+        .register-form {
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        .zoho-form {
+            width: 100%;
+        }
+
+        .zoho-form iframe {
+            width: 100%;
+            height: 850px;
+            border: none;
+            display: block;
+        }
+
+        .modal-content {
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            background: white;
+        }
+
+        .modal-header {
+            background: var(--primary);
+            color: var(--text);
+            border-bottom: none;
+            padding: 20px;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            width: 100%;
+        }
+
+        .modal-body {
+            padding: 0;
+            max-height: none;
+            overflow: hidden;
+        }
+        .modal-body .zoho-form iframe {
+            height: 750px;
+            width: 100%;
+            display: block;
+        }
+
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 80px 0 20px;
+            position: relative;
+        }
+
+        .footer-logo {
+            height: 100px;
+            margin-bottom: 20px;
+        }
+
+        .footer-about {
+            margin-bottom: 20px;
+        }
+
+        .footer-links h5 {
+            color: var(--accent1);
+            margin-bottom: 25px;
+            font-weight: 600;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h5:after {
+            display: none;  
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent1);
+            transform: translateX(5px);
+        }
+
+        .footer-social-icons {
+            margin-top: 30px;
+        }
+
+        .footer-social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .footer-social-icons a:hover {
+            background: var(--accent1);
+            transform: translateY(-3px);
+            color: white;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--accent1);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            z-index: 99;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary);
+            transform: translateY(-5px);
+            color: white;
+        }
+
+        .animate-up {
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 0.6s;
+        }
+
+        .animate-up.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .animate-delay-1 { transition-delay: 0.2s; }
+        .animate-delay-2 { transition-delay: 0.4s; }
+        .animate-delay-3 { transition-delay: 0.6s; }
+
+        .animate-delay-200 { transition-delay: 0.2s !important; }
+        .animate-delay-400 { transition-delay: 0.4s !important; }
+        .animate-delay-600 { transition-delay: 0.6s !important; }
+
+        .register-section .feature-list i {
+            font-size: 1.5rem;
+        }
+        .register-section .feature-list span {
+            font-size: 0.95rem;
+        }
+
+        /* === Responsive Adjustments === */
+        
+        @media (max-width: 991.98px) {
+            .hero {
+                padding: 150px 0 100px;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero .lead {
+                margin-bottom: 20px;
+            }
+            .hero-img, .hero-img:hover {
+                margin-top: 50px;
+                transform: none;
+            }
+            .register-section .text-content {
+                text-align: center !important;
+                margin-bottom: 40px;
+            }
+            .section-title:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .hero {
+                background-image: linear-gradient(rgba(2, 21, 44, 0.9), rgba(2, 21, 44, 0.9)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75');
+            }
+            .register-section {
+                background-image: linear-gradient(rgba(23, 83, 51, 0.9), rgba(23, 83, 51, 0.9)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=75');
+            }
+            .hero, .register-section {
+                background-attachment: scroll;
+            }
+            .hero {
+                padding: 120px 0 80px;
+            }
+            .hero h1 { font-size: 2.2rem; }
+            .hero .lead { font-size: 1.1rem; }
+            .section-title { margin-bottom: 40px; }
+            .register-section:before, .register-section:after, .hero:before {
+                height: 50px;
+                transform: skewY(-4deg);
+            }
+            .stats-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .blog-scroller {
+                -webkit-mask-image: none;
+                mask-image: none;
+            }
+            .blog-container {
+                flex-direction: column;
+                animation: none !important;
+                gap: 20px;
+            }
+            .blog-card {
+                flex: 1 1 auto;
+                width: 100%;
+            }
+            .zoho-form iframe, .modal-body .zoho-form iframe {
+                height: 600px;  
+            }
+            .services-section, .why-choose-us, .pricing-section, .blog-section, .brands-section, .success-stories, .get-in-touch, .stats-section, .register-section {
+                padding: 60px 0;
+            }
+            .feature-card, .pricing-card, .office-card, .testimonial-card, .service-item {
+                padding: 25px 20px;
+            }
+            .service-item:hover, .feature-card:hover, .pricing-card:hover, .blog-card:hover, .testimonial-card:hover {
+                transform: none;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            }
+            .pricing-card.popular {
+                transform: scale(1);
+            }
+            .animate-up {
+                animation: none !important;
+                transition: none !important;
+                transform: none !important;
+                opacity: 1 !important;
+            }
+            .btn-accent1:hover, .brand-logo:hover, .stat-item:hover, .social-link:hover, .footer-social-icons a:hover, .back-to-top:hover {
+                transform: none !important;
+            }
+            .office-title:after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            body { line-height: 1.5; }
+            .hero { padding: 100px 0 60px; }
+            .hero h1 { font-size: 1.8rem; }
+            .hero .lead { font-size: 1rem; }
+            .btn-accent1 { padding: 10px 20px; font-size: 0.9rem; }
+            .stats-container, .services-grid, .feature-grid, .pricing-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .stat-number { font-size: 2.5rem; }
+            .zoho-form iframe, .modal-body .zoho-form iframe {
+                height: 580px;  
+            }
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 40px;
+                height: 40px;
+                font-size: 16px;
+            }
+            .footer .row > div { margin-bottom: 20px; text-align: center; }
+            .footer-links h5:after { display: none; }
+            .footer-social-icons { text-align: center; }
+            .container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-content">
+            <h1 class="loader-company">Krystal7</h1>
+            <p class="loader-tagline">Every Business Dream Matters</p>
+        </div>
+        <div class="loader-panel-left"></div>
+        <div class="loader-panel-right"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Krystal7 Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/blog">Blog</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown d-none d-lg-block desktop-nav-item">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesMegaMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="servicesMegaMenu">
+                            <div class="mega-menu-grid">
+                                <div class="mega-menu-column">
+                                    <h6>Incorporation</h6>
+                                    <a class="dropdown-item" href="services/private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                    <a class="dropdown-item" href="services/public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                    <a class="dropdown-item" href="services/llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                    <a class="dropdown-item" href="services/opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                    <a class="dropdown-item" href="services/section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                    <a class="dropdown-item" href="services/foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary in India</a>
+                                    <a class="dropdown-item" href="services/producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                    <a class="dropdown-item" href="services/partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                    <a class="dropdown-item" href="services/Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Registrations</h6>
+                                    <a class="dropdown-item" href="services/gst-registration.html"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                    <a class="dropdown-item" href="services/msme-registration.html"><i class="fas fa-industry"></i> MSME</a>
+                                    <a class="dropdown-item" href="services/FSSAI%20Registration.html"><i class="fas fa-utensils"></i> FSSAI</a>
+                                    <a class="dropdown-item" href="services/epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                    <a class="dropdown-item" href="services/ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                    <a class="dropdown-item" href="services/Import%20Export%20Code%20(IEC).html"><i class="fas fa-globe-asia"></i> IEC</a>
+                                    <a class="dropdown-item" href="services/trademark-registration.html"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                    <a class="dropdown-item" href="services/Professional%20Tax%20(PT)%20Registration.html"><i class="fas fa-store"></i> PT</a>
+                                    <a class="dropdown-item" href="services/80%20aic.html"><i class="fas fa-hand-holding-heart"></i> 80G and 12AA</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Changes</h6>
+                                    <a class="dropdown-item" href="services/director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-map-marked-alt"></i> Address Change</a>
+                                    <a class="dropdown-item" href="services/Increase%20in%20authorized%20capita.HTML"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                    <a class="dropdown-item" href="services/Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-hand-holding-usd"></i> ESOP & ESPS Advisory</a>
+                                    <a class="dropdown-item" href="services/Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                    <a class="dropdown-item" href="services/Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Compliances</h6>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-building"></i> Compliances for Companies</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-handshake"></i> Compliances for LLPs</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-file-invoice"></i> Income Tax Returns</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-globe"></i> FEMA Compliances</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-book"></i> Accounting and Bookkeeping</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Certifications</h6>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-file-alt"></i> Valuation Report</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-certificate"></i> Net Worth Certificates</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-chart-line"></i> Turnover Certificate</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-users"></i> Shareholding Certificate</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-user-check"></i> Director Certificate</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item d-lg-none mobile-accordion">
+                         <div class="accordion" id="services-accordion-main">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="heading-services">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-services" aria-expanded="false" aria-controls="collapse-services">
+                                        Services
+                                    </button>
+                                </h2>
+                                <div id="collapse-services" class="accordion-collapse collapse" aria-labelledby="heading-services" data-bs-parent="#services-accordion-main">
+                                    <div class="accordion-body-nested">
+                                        <div class="accordion" id="services-accordion-level2">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-incorporation">Incorporation</button></h2>
+                                                <div id="collapse-incorporation" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="services/private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                                        <a class="dropdown-item" href="services/public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                                        <a class="dropdown-item" href="services/llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                                        <a class="dropdown-item" href="services/opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                                        <a class="dropdown-item" href="services/section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                                        <a class="dropdown-item" href="services/foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary</a>
+                                                        <a class="dropdown-item" href="services/producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                                        <a class="dropdown-item" href="services/partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                                        <a class="dropdown-item" href="services/Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-registrations">Business Registrations</button></h2>
+                                                <div id="collapse-registrations" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="services/gst-registration.html"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                                        <a class="dropdown-item" href="services/msme-registration.html"><i class="fas fa-industry"></i> MSME</a>
+                                                        <a class="dropdown-item" href="services/FSSAI%20Registration.html"><i class="fas fa-utensils"></i> FSSAI</a>
+                                                        <a class="dropdown-item" href="services/epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                                        <a class="dropdown-item" href="services/ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                                        <a class="dropdown-item" href="services/Import%20Export%20Code%20(IEC).html"><i class="fas fa-globe-asia"></i> IEC</a>
+                                                        <a class="dropdown-item" href="services/trademark-registration.html"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                                        <a class="dropdown-item" href="services/Professional%20Tax%20(PT)%20Registration.html"><i class="fas fa-store"></i> PT</a>
+                                                        <a class="dropdown-item" href="services/80%20aic.html"><i class="fas fa-hand-holding-heart"></i> 80G & 12AA</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-changes">Business Changes</button></h2>
+                                                <div id="collapse-changes" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="services/director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-map-marked-alt"></i> Address Change</a>
+                                                        <a class="dropdown-item" href="services/Increase%20in%20authorized%20capita.HTML"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                                        <a class="dropdown-item" href="services/Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-hand-holding-usd"></i> ESOP & ESPS Advisory</a>
+                                                        <a class="dropdown-item" href="services/Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                                        <a class="dropdown-item" href="services/Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-compliances">Compliances</button></h2>
+                                                <div id="collapse-compliances" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-building"></i> Compliances for Companies</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-handshake"></i> Compliances for LLPs</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-file-invoice"></i> Income Tax Returns</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-globe"></i> FEMA Compliances</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-book"></i> Accounting and Bookkeeping</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-certifications">Certifications</button></h2>
+                                                <div id="collapse-certifications" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-file-alt"></i> Valuation Report</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-certificate"></i> Net Worth Certificates</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-chart-line"></i> Turnover Certificate</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-users"></i> Shareholding Certificate</a>
+                                                        <a class="dropdown-item" href="#"><i class="fas fa-user-check"></i> Director Certificate</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                           </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="/blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#get-in-touch">Contact</a>
+                    </li>
+                </ul>
+                <a href="#register" class="btn btn-accent1 d-none d-lg-inline-block">Get Started</a>
+            </div>
+        </div>
+    </nav>
+    <div class="navbar-overlay"></div>
+
+    <div class="modal fade" id="zohoFormModal" tabindex="-1" aria-labelledby="zohoFormModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="zohoFormModalLabel">Connect With Us</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="zoho-form">
+                        <iframe src="https://forms.zohopublic.in/infokrys1/form/LeadstoCRM/formperma/HLbQOLquMu1GELGnmuqqMeblT8mw570Zgz3rbLG1YU8" frameborder="0"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 animate-up">
+                    <h1> Where Every Business Dream Finds <span class="text-accent1">Crystal Clarity</span></h1>
+                    <p class="lead my-4">From your very first registration to lasting growth, we handle the details with trusted Chartered expertise — keeping your business clear, compliant, and ready to thrive. No hidden costs, no guesswork — just clarity you can build on.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#services" class="btn btn-accent1 btn-lg">Our Services</a>
+                        <a href="#get-in-touch" class="btn btn-outline-light btn-lg">Contact Us</a>
+                    </div>
+                    <div class="d-flex align-items-center mt-4">
+                        <div class="d-flex">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Client" class="rounded-circle me-2" width="40" height="40">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Client" class="rounded-circle me-2" width="40" height="40" style="margin-left: -15px;">
+                            <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Client" class="rounded-circle me-2" width="40" height="40" style="margin-left: -15px;">
+                        </div>
+                        <div class="ms-3">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-star text-warning me-1"></i>
+                                <i class="fas fa-star text-warning me-1"></i>
+                                <i class="fas fa-star text-warning me-1"></i>
+                                <i class="fas fa-star text-warning me-1"></i>
+                                <i class="fas fa-star text-warning me-1"></i>
+                                <span class="ms-2">5.0</span>
+                            </div>
+                            <small>Trusted by 1000+ businesses</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block animate-up animate-delay-1">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Business Team" class="img-fluid hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="why-choose-us">
+        <div class="why-choose-bg"></div>
+        <div class="container py-5">
+            <h2 class="text-center section-title animate-up">Why Leaders Choose Krystal7</h2>
+            <p class="text-center mb-5 animate-up animate-delay-1">Experience clarity, confidence, and dedicated care with every step</p>
+            <div class="feature-grid">
+                <div class="feature-card animate-up">
+                    <img src="https://img.icons8.com/fluency/96/000000/time.png" class="feature-icon" alt="Time Saving" loading="lazy" decoding="async">
+                    <h3 class="feature-title">Freedom to Focus</h3>
+                    <p class="feature-text">Forget paperwork and red tape — we handle the hassle while you focus on building your legacy. Our streamlined systems give you back the thing money can't buy: time.</p>
+                </div>
+                <div class="feature-card animate-up animate-delay-1">
+                    <img src="https://img.icons8.com/fluency/96/search-in-list.png" class="feature-icon" alt="Cost Effective" loading="lazy" decoding="async">
+                    <h3 class="feature-title">Krystal-Clear Transparency</h3>
+                    <p class="feature-text">Transparency isn't just a word for us — it's how we work. From clear, upfront pricing to straightforward guidance, we make sure you know exactly what you're paying for and why — so there are no hidden costs or unexpected surprises, ever.</p>
+                </div>
+                <div class="feature-card animate-up animate-delay-2">
+                    <img src="https://img.icons8.com/fluency/96/000000/conference-call.png" class="feature-icon" alt="Expert Team" loading="lazy" decoding="async">
+                    <h3 class="feature-title">Elite Expertise</h3>
+                    <p class="feature-text">Work with top-tier Chartered Accountants, Company Secretaries, legal strategists, and business consultants. Decades of experience, tailored to you.</p>
+                </div>
+                <div class="feature-card animate-up animate-delay-3">
+                    <img src="https://img.icons8.com/fluency/96/000000/customer-support.png" class="feature-icon" alt="Dedicated Support" loading="lazy" decoding="async">
+                    <h3 class="feature-title">Dedicated Relationship</h3>
+                    <p class="feature-text">Enjoy a dedicated advisor who knows your business inside out — and is always just a call away. We're here for you, whenever you need clarity, action, or reassurance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="register-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-content">
+                    <h2 class="section-title text-white mb-3 animate-up" style="text-align: left; line-height: 1.2;">
+                        Let's Turn Your <span class="text-accent1">Vision</span> into a <span class="text-accent1">Venture</span>
+                    </h2>
+                    <p class="text-light mb-4 animate-up animate-delay-200">
+                        Your business journey deserves the best start. Provide us with a few details, and our expert team will craft a personalized plan to bring your goals to life.
+                    </p>
+                    <ul class="list-unstyled text-light feature-list">
+                        <li class="d-flex align-items-start mb-3 animate-up animate-delay-400">
+                            <i class="fas fa-check-circle text-accent1 me-3 mt-1"></i>
+                            <span><strong>Free Consultation:</strong> A no-obligation call to discuss your ideas and challenges.</span>
+                        </li>
+                        <li class="d-flex align-items-start mb-3 animate-up animate-delay-600">
+                            <i class="fas fa-chart-pie text-accent1 me-3 mt-1"></i>
+                            <span><strong>Customized Roadmap:</strong> A clear, actionable plan tailored to your business needs.</span>
+                        </li>
+                        <li class="d-flex align-items-start animate-up animate-delay-800">
+                            <i class="fas fa-user-shield text-accent1 me-3 mt-1"></i>
+                            <span><strong>Expert Guidance:</strong> Connect with a dedicated advisor to guide you every step of the way.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7 animate-up animate-delay-1">
+                    <div class="register-form">
+                        <div class="zoho-form">
+                            <iframe src="https://forms.zohopublic.in/infokrys1/form/LeadstoCRM/formperma/HLbQOLquMu1GELGnmuqqMeblT8mw570Zgz3rbLG1YU8" frameborder="0" class="zoho-form"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="services" class="services-section" style="background-color: var(--light-bg); padding-top: 150px;">
+        <div class="services-bg"></div>
+        <div class="container">
+            <div class="services-header animate-up">
+                <h2 class="section-title">Our Services</h2>
+                <p class="mt-3 text-center">Comprehensive solutions to streamline your business operations and compliance needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-item animate-up">
+                    <i class="fas fa-building service-icon-fa"></i>
+                    <h3 class="service-title">Company Registration</h3>
+                    <p class="service-description">Incorporate your business with ease, from private limited companies to LLPs, ensuring legal compliance and scalability.</p>
+                    <a href="services/private-limited-company.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-1">
+                    <i class="fas fa-handshake service-icon-fa"></i>
+                    <h3 class="service-title">Limited Liability Partnership</h3>
+                    <p class="service-description">Set up an LLP with professional assistance for flexibility and limited liability benefits.</p>
+                    <a href="services/llp-registration.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-2">
+                    <i class="fas fa-file-invoice-dollar service-icon-fa"></i>
+                    <h3 class="service-title">GST Filing & Compliance</h3>
+                    <p class="service-description">Hassle-free GST registration, filing, and compliance services to keep your business tax-ready.</p>
+                    <a href="services/gst-registration.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-3">
+                    <i class="fas fa-user-tie service-icon-fa"></i>
+                    <h3 class="service-title">Director Change</h3>
+                    <p class="service-description">Seamlessly manage changes in company directorship with expert guidance and compliance.</p>
+                    <a href="services/director-change.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up">
+                    <i class="fas fa-chart-pie service-icon-fa"></i>
+                    <h3 class="service-title">Valuation Report</h3>
+                    <p class="service-description">Accurate valuation reports for your business to support funding and compliance needs.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-1">
+                    <i class="fas fa-calculator service-icon-fa"></i>
+                    <h3 class="service-title">Accounting and Bookkeeping</h3>
+                    <p class="service-description">Professional bookkeeping and accounting to keep your financials organized and compliant.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-2">
+                    <i class="fas fa-registered service-icon-fa"></i>
+                    <h3 class="service-title">Trademark Registration</h3>
+                    <p class="service-description">Protect your brand with comprehensive trademark registration and monitoring services.</p>
+                    <a href="services/trademark-registration.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-item animate-up animate-delay-3">
+                    <i class="fas fa-file-contract service-icon-fa"></i>
+                    <h3 class="service-title">Professional CA Certificate</h3>
+                    <p class="service-description">We provide a wide range of certifications required for various financial and regulatory purposes.</p>
+                    <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="stats-section">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="container animate-up">
+            <h2 class="text-center section-title text-white">Our Reach</h2>
+            <p class="text-center text-white-50 mb-5 animate-up animate-delay-1">Empowering businesses across the globe with unparalleled expertise</p>
+            <div class="stats-container">
+                <div class="stat-item animate-up">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-number" data-count="1000">0</div>
+                    <div class="stat-label">Thriving Clients</div>
+                </div>
+                <div class="stat-item animate-up animate-delay-1">
+                    <i class="fas fa-award stat-icon"></i>
+                    <div class="stat-number" data-count="30">0</div>
+                    <div class="stat-label">Years of Industry experience</div>
+                </div>
+                <div class="stat-item animate-up animate-delay-2">
+                    <i class="fas fa-user-tie stat-icon"></i>
+                    <div class="stat-number" data-count="50">0</div>
+                    <div class="stat-label">Expert Advisors</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+        <div class="pricing-bg"></div>
+        <div class="container">
+            <h2 class="text-center section-title animate-up">Pricing Plans</h2>
+            <p class="text-center mb-5 animate-up animate-delay-1">Flexible pricing options to suit your business needs</p>
+            <div class="pricing-grid">
+                <div class="pricing-card animate-up">
+                    <h3 class="pricing-title">⁠All-in-one Company Incorporation Package</h3>
+                    <div class="pricing-price">₹2,499<span class="pricing-period">/Excluding government fees</span></div>
+                    <ul class="pricing-features">
+                        <li>Memorandum of Association</li>
+                        <li>Articles of Association</li>
+                        <li>Certificate of Incorporation</li>
+                        <li>Digital Signature Certificate (for all stakeholders)</li>
+                        <li>PF Registration</li>
+                        <li>ESIC Registration</li>
+                        <li>Certificate of Business Commencement (INC-20A)</li>
+                        <li>Bank Account Opening Support</li>
+                        <li>Share Certificates (Format)</li>
+                    </ul>
+                    <a href="#register" class="pricing-btn">Get Started</a>
+                </div>
+                <div class="pricing-card popular animate-up animate-delay-1">
+                    <div class="popular-badge">best seller</div>
+                    <h3 class="pricing-title">⁠All-in-one Annual Compliance Package for Companies</h3>
+                    <div class="pricing-price">₹29,999<span class="pricing-period">/per year</span></div>
+                    <ul class="pricing-features">
+                        <li>Appointment of Auditor (Form ADT-1)</li>
+                        <li> GST Filings</li>
+                        <li>TDS Filings</li>
+                        <li>Maintenance of Statutory Registers and Minutes Book</li>
+                        <li>Director's KYC and ITR</li>
+                        <li>Financial Statements and Audit of the Company</li>
+                        <li> Annual Returns of the Company (AOC-4 and MGT-7)</li>
+                        <li>Return of Deposits (Form DPT-03)</li>
+                        <li>Income Tax Return of the Company (ITR-6)</li>
+                    </ul>
+                    <a href="#register" class="pricing-btn">Get Started</a>
+                </div>
+                <div class="pricing-card animate-up animate-delay-2">
+                    <h3 class="pricing-title"> ⁠All-in-one business license package</h3>
+                    <div class="pricing-price">₹4,999<span class="pricing-period">/Excluding government fees</span></div>
+                    <ul class="pricing-features">
+                        <li>Professional Tax Registration</li>
+                        <li>Gumasta/Shops and Establishment License</li>
+                        <li>Labour Welfare Fund Registration</li>
+                        <li>GST Registration</li>
+                        <li>MSME Registration</li>
+                        <li>Fssai Registration (Basic)</li>
+                    </ul>
+                    <a href="#register" class="pricing-btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="text-center section-title animate-up">Latest From Our Blog</h2>
+            <p class="text-center mb-5 animate-up animate-delay-1">Insights and updates to help your business grow</p>
+            <div class="blog-scroller">
+                <div class="blog-container" id="blog-container">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands-section">
+        <div class="container">
+            <h2 class="text-center section-title animate-up">Trusted by Leading Brands</h2>
+            <p class="text-center mb-5 animate-up animate-delay-1">We're proud to partner with industry leaders across various sectors</p>
+            <div class="d-flex justify-content-center flex-wrap align-items-center">
+                <img src="images/amazon.png" alt="Brand Logo 1" class="brand-logo animate-up" loading="lazy" decoding="async">
+                <img src="images/main1.png" alt="Brand Logo 2" class="brand-logo animate-up animate-delay-1" loading="lazy" decoding="async">
+                <img src="images/razorpay.jpeg" alt="Brand Logo 3" class="brand-logo animate-up animate-delay-2" loading="lazy" decoding="async">
+                <img src="images/zoho.jpeg" alt="Brand Logo 4" class="brand-logo animate-up animate-delay-3" loading="lazy" decoding="async">
+                <img src="images/idfc.jpeg" alt="Brand Logo 5" class="brand-logo animate-up" loading="lazy" decoding="async">
+            </div>
+        </div>
+    </section>
+
+    <section class="success-stories">
+        <div class="container">
+            <h2 class="text-center section-title text-white animate-up">Success Stories</h2>
+            <p class="text-center text-white-50 mb-5 animate-up animate-delay-1">Real stories from our clients who achieved their goals with us</p>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card animate-up">
+                        <p class="quote">"Registering my trademark and clarifying my business structuring was an incredible experience from start to finish. I was treated with the utmost respect, patience, and professionalism. Every detail was explained clearly, and I always felt supported, never rushed or overwhelmed. They made a complex process feel simple and approachable, taking the time to answer my questions and guide me through each step. I truly felt valued—not just as a client, but as a creator whose work matters. This experience gave me peace of mind and confidence, and I couldn't be happier with the service I received. Highly recommended for anyone seeking IP protection! "</p>
+                        <div class="d-flex align-items-center">
+                            <img src="images/2.jpg" alt="Client" class="testimonial-img" loading="lazy" decoding="async">
+                            <div>
+                                <div class="author">Mr. Dhruv Garg</div>
+                                <div class="position">Businessman</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card animate-up animate-delay-1">
+                        <p class="quote">"Krystal7 Consultants has an exemplary and professional attitude in their approach to services rendered by them. The team and it's leaders are thoroughly aggressive all throughout setting the processes timely and getting procedures done in a time bound and disciplined manner. Highly recommended Consultants to go-to. We wish them all the very best in all their future endeavours and growth story."</p>
+                        <div class="d-flex align-items-center">
+                            <img src="images/1.jpg" alt="Client" class="testimonial-img" loading="lazy" decoding="async">
+                            <div>
+                                <div class="author">Mr. Anish Bhasakaran</div>
+                                <div class="position">Managing Director at Conelec Associates Private Limited</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="testimonial-card animate-up animate-delay-2">
+                        <p class="quote">"The compliance landscape in India is truly challenging. After a frustrating experience with a previous consultant that brought more stress than solutions and lacked accountability, Krystal7 Consultants has been a breath of fresh air. They now manage our statutory filings, accounting, payroll, and labour law compliances—all with complete transparency and professionalism. What sets them apart is their proactive updates and human approach; we always know exactly where things stand, and there are no hidden surprises. For the first time, I feel at peace knowing our compliance is truly taken care of. Krystal7 isn't just another service provider—they are a genuine partner committed to our business growth and peace of mind."</p>
+                        <div class="d-flex align-items-center">
+                            <img src="images/11.jpg" alt="Client" class="testimonial-img" loading="lazy" decoding="async">
+                            <div>
+                                <div class="author">Mr.Anil Kumar Singh</div>
+                                <div class="position">Managing Director & CEO</div>
+                                <div class="position">Shertech Information Solutions Private Limited</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="get-in-touch" class="get-in-touch">
+        <div class="container">
+            <h2 class="text-center section-title animate-up">Get in Touch</h2>
+            <p class="text-center mb-5 animate-up animate-delay-1">We're here to help you succeed. Reach out to us today!</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-md-6 mb-4">
+                    <div class="office-card animate-up">
+                        <h3 class="office-title">Head Office</h3>
+                        <div class="info-item">
+                            <span class="info-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <div class="info-content">
+                                <h5>Address</h5>
+                                <p>Sube Singh Fauji Residence, Near SD Heritage Pride School, Sector 85, Gurugram, Haryana, India- 122004</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon"><i class="fas fa-phone-alt"></i></span>
+                            <div class="info-content">
+                                <h5>Phone</h5>
+                                <p> 9973830035</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon"><i class="fas fa-envelope"></i></span>
+                            <div class="info-content">
+                                <h5>Email</h5>
+                                <p><a href="mailto:business@krystal7.com" style="text-decoration: none; color: #666;">business@krystal7.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-5 col-md-6 mb-4">
+                    <div class="office-card animate-up animate-delay-2">
+                        <h3 class="office-title">Connect With Us</h3>
+                        <p>Follow us on social media for the latest updates and insights.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/your-page" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.twitter.com/your-handle" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.linkedin.com/company/krystal7-consultants/" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/krystal7.consultants?igsh=OXBhZ3E1aHR3Njc4" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                        <div class="mt-4">
+                            <button class="btn btn-accent1 w-100" data-bs-toggle="modal" data-bs-target="#zohoFormModal">Send a Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <img src="images/l1.jpeg" alt="Krystal7 Footer Logo" class="footer-logo animate-up" loading="lazy" decoding="async">
+                    <p class="footer-about">Business Solutions provides comprehensive services to help your business thrive, from incorporation to compliance.</p>
+                    <div class="footer-social-icons">
+                        <a href="https://www.facebook.com/" class="animate-up" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/" class="animate-up animate-delay-1" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/krystal7-consultants/" class="animate-up animate-delay-2" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://www.instagram.com/krystal7.consultants?igsh=OXBhZ3E1aHR3Njc4" class="animate-up animate-delay-3" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                    
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-links animate-up">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#stats">Our Reach</a></li>
+                            <li><a href="#get-in-touch">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-links animate-up animate-delay-1">
+                        <h5>Services</h5>
+                        <ul>
+                            <li><a href="services/gst-registration.html">GST Registration</a></li>
+                            <li><a href="services/private-limited-company.html">Company Incorporation</a></li>
+                            <li><a href="services/trademark-registration.html">Trademark Registration</a></li>
+                            <li><a href="#">Accounting Services</a></li>
+                            <li><a href="#">Compliance Management</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-links animate-up animate-delay-2">
+                        <h5>Contact Info</h5>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt me-2"></i> Sube Singh Fauji Residence, Near SD Heritage Pride School, Sector 85, Gurugram, Haryana, India- 122004</li>
+                            <li><i class="fas fa-phone-alt me-2"></i>9973830035</li>
+                            <li><i class="fas fa-envelope me-2"></i><a href="mailto:business@krystal7.com" style="text-decoration: none; color: rgba(255, 255, 255, 0.8);">business@krystal7.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-center animate-up">
+                <p>&copy; 2025 krystal7. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top"><i class="fas fa-chevron-up"></i></a>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const isMobile = window.matchMedia('(max-width: 991.98px)').matches;
+
+            // FIXED Loader Logic
+            const loaderWrapper = document.getElementById('loader');
+            
+            // Force hide loader after a maximum time regardless of other conditions
+            const maxLoaderTime = 3000; // 3 seconds max
+            
+            function hideLoader() {
+                if (loaderWrapper) {
+                    loaderWrapper.classList.add('loaded');
+                    setTimeout(() => {
+                        loaderWrapper.style.display = 'none';
+                    }, 1200);
+                }
+            }
+            
+            // Hide loader after animation completes or max time
+            setTimeout(hideLoader, maxLoaderTime);
+
+            // Timed Zoho Form Modal
+            setTimeout(() => {
+                const zohoModalElement = document.getElementById('zohoFormModal');
+                if (zohoModalElement && !zohoModalElement.classList.contains('show') && !sessionStorage.getItem('modalShown')) {
+                    const zohoModal = new bootstrap.Modal(zohoModalElement);
+                    zohoModal.show();
+                    sessionStorage.setItem('modalShown', 'true');
+                }
+            }, 20000);
+
+            // Navbar Scroll Effect
+            const navbar = document.querySelector('.navbar');
+            const handleScroll = () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            };
+            window.addEventListener('scroll', handleScroll, { passive: true });
+            handleScroll();
+            
+            // MOBILE NAVBAR LOGIC - ENHANCED
+            const navbarCollapse = document.getElementById('navbarNav');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            const navbarOverlay = document.querySelector('.navbar-overlay');
+
+            if (navbarToggler && navbarCollapse) {
+                // Enhanced show/hide logic
+                navbarCollapse.addEventListener('show.bs.collapse', function () {
+                    document.body.classList.add('mobile-nav-active');
+                    // Store current scroll position
+                    document.body.dataset.scrollY = window.scrollY;
+                    document.body.style.top = `-${window.scrollY}px`;
+                });
+
+                navbarCollapse.addEventListener('hide.bs.collapse', function () {
+                    document.body.classList.remove('mobile-nav-active');
+                    // Restore scroll position
+                    const scrollY = document.body.dataset.scrollY;
+                    document.body.style.top = '';
+                    window.scrollTo(0, parseInt(scrollY || '0'));
+                });
+
+                // Enhanced overlay click handling
+                if (navbarOverlay) {
+                    navbarOverlay.addEventListener('click', function() {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                        bsCollapse.hide();
+                    });
+                }
+                
+                // Close menu on window resize
+                window.addEventListener('resize', function() {
+                    if (window.innerWidth > 991) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                        if (bsCollapse && navbarCollapse.classList.contains('show')) {
+                            bsCollapse.hide();
+                        }
+                    }
+                });
+            }
+
+            // Back to Top Button
+            const backToTop = document.querySelector('.back-to-top');
+            const handleBackToTop = () => {
+                if (window.scrollY > 300) {
+                    backToTop.classList.add('active');
+                } else {
+                    backToTop.classList.remove('active');
+                }
+            };
+            window.addEventListener('scroll', handleBackToTop, { passive: true });
+            handleBackToTop();
+
+            // Enhanced smooth scroll with better mobile handling
+            document.querySelectorAll('a[href^="#"], .mobile-accordion .dropdown-item').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    // Don't interfere with accordion toggles
+                    if (this.dataset.bsToggle === 'collapse') return;
+                    
+                    const targetId = this.getAttribute('href');
+                    
+                    if (!targetId || targetId.startsWith('services/')) {
+                        // External link, close menu and navigate
+                        if (document.body.classList.contains('mobile-nav-active')) {
+                            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                            bsCollapse.hide();
+                        }
+                        return;
+                    }
+
+                    e.preventDefault();
+                    
+                    // Close mobile menu first
+                    if (document.body.classList.contains('mobile-nav-active')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                        bsCollapse.hide();
+                        
+                        // Wait for menu to close before scrolling
+                        setTimeout(() => {
+                            performScroll(targetId);
+                        }, 400);
+                    } else {
+                        performScroll(targetId);
+                    }
+                });
+            });
+
+            function performScroll(targetId) {
+                if (targetId === '#') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const offsetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight - 20;
+                        window.scrollTo({
+                            top: Math.max(0, offsetPosition),
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            }
+
+            // Animation on Scroll
+            if (!isMobile) {
+                const animateElements = document.querySelectorAll('.animate-up');
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('show');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                animateElements.forEach(element => observer.observe(element));
+            } else {
+                document.querySelectorAll('.animate-up').forEach(el => el.classList.add('show'));
+            }
+
+            // Counter Animation
+            function startCounter(counter) {
+                const target = +counter.getAttribute('data-count');
+                if (counter.dataset.countingStarted) return;
+                counter.dataset.countingStarted = 'true';
+                
+                let current = 0;
+                const duration = 2000;
+                const stepTime = 20;
+                const increment = target / (duration / stepTime);
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        clearInterval(timer);
+                        counter.innerText = target.toLocaleString();
+                    } else {
+                        counter.innerText = Math.ceil(current).toLocaleString();
+                    }
+                }, stepTime);
+            }
+
+            const counters = document.querySelectorAll('.stat-number');
+            const counterObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        startCounter(entry.target);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            counters.forEach(counter => counterObserver.observe(counter));
+            
+            // 3D Tilt Effect for Service Cards (Desktop Only)
+            if (!isMobile) {
+                const serviceItems = document.querySelectorAll('.service-item');
+                serviceItems.forEach(item => {
+                    item.addEventListener('mousemove', (e) => {
+                        const rect = item.getBoundingClientRect();
+                        const x = e.clientX - rect.left - rect.width / 2;
+                        const y = e.clientY - rect.top - rect.height / 2;
+                        const rotateX = -y / 20;
+                        const rotateY = x / 20;
+                        item.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+                    });
+                    item.addEventListener('mouseenter', () => {
+                        item.style.transition = 'transform 0.1s linear';
+                    });
+                    item.addEventListener('mouseleave', () => {
+                        item.style.transition = 'transform 0.4s ease, box-shadow 0.4s ease';
+                        item.style.transform = 'rotateX(0deg) rotateY(0deg) scale(1)';
+                    });
+                });
+            }
+
+           // DYNAMIC BLOG SECTION - Fetches from your Flask Backend
+            const blogContainer = document.getElementById('blog-container');
+            const isBlogMobile = window.matchMedia('(max-width: 767px)').matches;
+
+            // This is the URL of the API you just created.
+            const apiUrl = 'http://127.0.0.1:5001/api/blogs';
+
+            function createBlogCard(post) {
+                const card = document.createElement('div');
+                card.className = 'blog-card';
+                card.innerHTML = `
+                    <div class="blog-img-container">
+                        <span class="blog-date">${post.date}</span>
+                        <img src="${post.imageUrl}" alt="${post.title}" class="blog-img" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/350x250?text=Image';">
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">${post.title}</h3>
+                        <p class="blog-excerpt">${post.excerpt}</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                `;
+                return card;
+            }
+
+            // Fetch the blog posts from your backend API
+            fetch(apiUrl)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json();
+                })
+                .then(blogData => {
+                    blogContainer.innerHTML = ''; // Clear any old static content
+
+                    // Populate the container with the fetched blog posts
+                    blogData.forEach(post => {
+                        blogContainer.appendChild(createBlogCard(post));
+                    });
+
+                    // Re-initialize the scrolling animation for desktop if there are posts
+                    if (!isBlogMobile && blogData.length > 0) {
+                        const originalCards = Array.from(blogContainer.children);
+                        originalCards.forEach(card => {
+                            blogContainer.appendChild(card.cloneNode(true));
+                        });
+                        
+                        const cardWidth = 350;
+                        const gap = 30;
+                        const scrollDistance = (cardWidth + gap) * blogData.length;
+                        const animationDuration = blogData.length * 5;
+
+                        document.documentElement.style.setProperty('--scroll-end', `-${scrollDistance}px`);
+                        blogContainer.style.animation = `scroll ${animationDuration}s linear infinite`;
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching blog posts:', error);
+                    blogContainer.innerHTML = '<p class="text-center">Could not load blog posts at this time.</p>';
+                });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limited Liability Partnership (LLP) Registration | Krystal7 Consultants</title>
+
+    <meta name="description"
+        content="Register an LLP for the perfect blend of flexibility and corporate security. Krystal7 handles LLP registration in India, offering limited liability and easy management for modern partnerships.">
+    <meta name="keywords"
+        content="LLP Registration, Limited Liability Partnership, LLP vs Private Limited Company, LLP Act 2008, FiLLiP Form, How to form an LLP, Business Registration India, Professional Services Firm, Startup India, Designated Partner">
+    <meta name="author" content="Krystal7 Consultants">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krystal7.com/services/llp-registration.html">
+    <meta property="og:title" content="Limited Liability Partnership (LLP) Registration | Krystal7 Consultants">
+    <meta property="og:description"
+        content="Modern Partnership, Maximum Peace of Mind. We provide expert LLP registration services, combining the flexibility of a partnership with the protection of a company.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/style.css') }}">
+</head>
+
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-panel-left"></div>
+        <div class="loader-panel-right"></div>
+        <div class="loader-content">
+            <div class="loader-company">KRYSTAL7</div>
+            <div class="loader-tagline">Business Solutions Made Simple</div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Krystal7 Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#about">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown d-none d-lg-block desktop-nav-item">
+                        <a class="nav-link dropdown-toggle active" href="#" id="servicesMegaMenu" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="servicesMegaMenu">
+                            <div class="mega-menu-grid">
+                                <div class="mega-menu-column">
+                                    <h6>Incorporation</h6>
+                                    <a class="dropdown-item" href="private-limited-company.html"><i
+                                            class="fas fa-building"></i> Private Limited Company</a>
+                                    <a class="dropdown-item" href="public-limited-company.html"><i
+                                            class="fas fa-building"></i> Public Limited Company</a>
+                                    <a class="dropdown-item" href="llp-registration.html"><i
+                                            class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                    <a class="dropdown-item" href="opc-registration.html"><i class="fas fa-user"></i>
+                                        One Person Company</a>
+                                    <a class="dropdown-item" href="section-8-company.html"><i class="fas fa-heart"></i>
+                                        Section 8 Company</a>
+                                    <a class="dropdown-item" href="foreign-subsidiary.html"><i class="fas fa-globe"></i>
+                                        Foreign Subsidiary in India</a>
+                                    <a class="dropdown-item" href="producer-company.html"><i class="fas fa-tractor"></i>
+                                        Producer Company</a>
+                                    <a class="dropdown-item" href="partnership-firm.html"><i class="fas fa-users"></i>
+                                        Partnership Firm</a>
+                                    <a class="dropdown-item" href="Sole-Proprietorship.html"><i
+                                            class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Registrations</h6>
+                                    <a class="dropdown-item" href="gst-registration.html"><i
+                                            class="fas fa-file-invoice-dollar"></i> GST</a>
+                                    <a class="dropdown-item" href="msme-registration.html"><i
+                                            class="fas fa-industry"></i> MSME</a>
+                                    <a class="dropdown-item" href="FSSAI%20Registration.html"><i
+                                            class="fas fa-utensils"></i> FSSAI</a>
+                                    <a class="dropdown-item" href="epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                    <a class="dropdown-item" href="ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='import-export-code-iec.html') }}"><i
+                                            class="fas fa-globe-asia"></i> IEC</a>
+                                    <a class="dropdown-item" href="trademark-registration.html"><i
+                                            class="fas fa-trademark"></i> Trade Mark</a>
+                                    <a class="dropdown-item" href="Professional%20Tax%20(PT)%20Registration.html"><i
+                                            class="fas fa-store"></i> PT</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='80g and 12aa.html') }}"><i
+                                            class="fas fa-hand-holding-heart"></i> 80G and 12AA</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Changes</h6>
+                                    <a class="dropdown-item" href="director-change.html"><i
+                                            class="fas fa-user-plus"></i> Director Change</a>
+                                    <a class="dropdown-item" href="Change%20of%20Legal%20Name.html"><i
+                                            class="fas fa-signature"></i> Change of Legal Name</a>
+                                    <a class="dropdown-item" href="Change%20in%20Business%20Activity.html"><i
+                                            class="fas fa-briefcase"></i> Change in Business Activity</a>
+                                    <a class="dropdown-item" href="%22Increase%20in%20authorized%20capita.HTML%22"><i
+                                            class="fas fa-coins"></i> Authorised Capital Change</a>
+                                    <a class="dropdown-item" href="Increase%20in%20Paid-up%20Capital.html"><i
+                                            class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                    <a class="dropdown-item" href="Share%20Transfer.html"><i
+                                            class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                    <a class="dropdown-item" href="Company%20Dormancy.html"><i class="fas fa-bed"></i>
+                                        Company Dormancy</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Compliances</h6>
+                                    <a class="dropdown-item" href="Provident%20Fund.html"><i
+                                            class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-building"></i> Compliances for
+                                        Companies</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-handshake"></i> Compliances for
+                                        LLPs</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-file-invoice"></i> Income Tax
+                                        Returns</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-globe"></i> FEMA Compliances</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-book"></i> Accounting and
+                                        Bookkeeping</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Other Services</h6>
+                                    <a class="dropdown-item" href="startup%20india.html"><i class="fas fa-rocket"></i>
+                                        Startup India</a>
+                                    <a class="dropdown-item" href="fpomark.html"><i class="fas fa-leaf"></i> FPO
+                                        Mark</a>
+                                    <a class="dropdown-item" href="shops-establishments.html"><i
+                                            class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                    <a class="dropdown-item" href="Funding%20Advisory.html"><i
+                                            class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                    <a class="dropdown-item" href="cpan.html"><i class="fas fa-id-card"></i> CPAN</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item d-lg-none mobile-accordion">
+                        <div class="accordion" id="services-accordion-main">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="heading-services">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapse-services" aria-expanded="false"
+                                        aria-controls="collapse-services">
+                                        Services
+                                    </button>
+                                </h2>
+                                <div id="collapse-services" class="accordion-collapse collapse"
+                                    aria-labelledby="heading-services" data-bs-parent="#services-accordion-main">
+                                    <div class="accordion-body-nested">
+                                        <div class="accordion" id="services-accordion-level2">
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                                        type="button" data-bs-toggle="collapse"
+                                                        data-bs-target="#collapse-incorporation">Incorporation</button>
+                                                </h2>
+                                                <div id="collapse-incorporation" class="accordion-collapse collapse"
+                                                    data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="private-limited-company.html"><i
+                                                                class="fas fa-building"></i> Private Limited Company</a>
+                                                        <a class="dropdown-item" href="public-limited-company.html"><i
+                                                                class="fas fa-building"></i> Public Limited Company</a>
+                                                        <a class="dropdown-item" href="llp-registration.html"><i
+                                                                class="fas fa-handshake"></i> Limited Liability
+                                                            Partnership</a>
+                                                        <a class="dropdown-item" href="opc-registration.html"><i
+                                                                class="fas fa-user"></i> One Person Company</a>
+                                                        <a class="dropdown-item" href="section-8-company.html"><i
+                                                                class="fas fa-heart"></i> Section 8 Company</a>
+                                                        <a class="dropdown-item" href="foreign-subsidiary.html"><i
+                                                                class="fas fa-globe"></i> Foreign Subsidiary</a>
+                                                        <a class="dropdown-item" href="producer-company.html"><i
+                                                                class="fas fa-tractor"></i> Producer Company</a>
+                                                        <a class="dropdown-item" href="partnership-firm.html"><i
+                                                                class="fas fa-users"></i> Partnership Firm</a>
+                                                        <a class="dropdown-item" href="Sole-Proprietorship.html"><i
+                                                                class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                                        type="button" data-bs-toggle="collapse"
+                                                        data-bs-target="#collapse-registrations">Business
+                                                        Registrations</button></h2>
+                                                <div id="collapse-registrations" class="accordion-collapse collapse"
+                                                    data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="gst-registration.html"><i
+                                                                class="fas fa-file-invoice-dollar"></i> GST</a>
+                                                        <a class="dropdown-item" href="msme-registration.html"><i
+                                                                class="fas fa-industry"></i> MSME</a>
+                                                        <a class="dropdown-item" href="FSSAI%20Registration.html"><i
+                                                                class="fas fa-utensils"></i> FSSAI</a>
+                                                        <a class="dropdown-item" href="epfo.html"><i
+                                                                class="fas fa-briefcase"></i> EPFO</a>
+                                                        <a class="dropdown-item" href="ESIC.html"><i
+                                                                class="fas fa-shield-alt"></i> ESIC</a>
+                                                        <a class="dropdown-item"
+                                                            href="{{ url_for('service_pages', filename='import-export-code-iec.html') }}"><i
+                                                                class="fas fa-globe-asia"></i> IEC</a>
+                                                        <a class="dropdown-item" href="trademark-registration.html"><i
+                                                                class="fas fa-trademark"></i> Trade Mark</a>
+                                                        <a class="dropdown-item"
+                                                            href="Professional%20Tax%20(PT)%20Registration.html"><i
+                                                                class="fas fa-store"></i> PT</a>
+                                                        <a class="dropdown-item" href="{{ url_for('service_pages', filename='80g and 12aa.html') }}"><i
+                                                                class="fas fa-hand-holding-heart"></i> 80G & 12AA</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                                        type="button" data-bs-toggle="collapse"
+                                                        data-bs-target="#collapse-changes">Business Changes</button>
+                                                </h2>
+                                                <div id="collapse-changes" class="accordion-collapse collapse"
+                                                    data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="director-change.html"><i
+                                                                class="fas fa-user-plus"></i> Director Change</a>
+                                                        <a class="dropdown-item"
+                                                            href="Change%20of%20Legal%20Name.html"><i
+                                                                class="fas fa-signature"></i> Change of Legal Name</a>
+                                                        <a class="dropdown-item"
+                                                            href="Change%20in%20Business%20Activity.html"><i
+                                                                class="fas fa-briefcase"></i> Change in Business
+                                                            Activity</a>
+                                                        <a class="dropdown-item"
+                                                            href="%22Increase%20in%20authorized%20capita.HTML%22"><i
+                                                                class="fas fa-coins"></i> Authorised Capital Change</a>
+                                                        <a class="dropdown-item"
+                                                            href="Increase%20in%20Paid-up%20Capital.html"><i
+                                                                class="fas fa-money-bill-wave"></i> Paid-up Capital
+                                                            Change</a>
+                                                        <a class="dropdown-item" href="Share%20Transfer.html"><i
+                                                                class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                                        <a class="dropdown-item" href="Company%20Dormancy.html"><i
+                                                                class="fas fa-bed"></i> Company Dormancy</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="accordion-item">
+                                                <h2 class="accordion-header"><button class="accordion-button collapsed"
+                                                        type="button" data-bs-toggle="collapse"
+                                                        data-bs-target="#collapse-compliances">Compliances &
+                                                        More</button></h2>
+                                                <div id="collapse-compliances" class="accordion-collapse collapse"
+                                                    data-bs-parent="#services-accordion-level2">
+                                                    <div class="accordion-body-nested">
+                                                        <a class="dropdown-item" href="Provident%20Fund.html"><i
+                                                                class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                                        <a class="dropdown-item" href="startup%20india.html"><i
+                                                                class="fas fa-rocket"></i> Startup India</a>
+                                                        <a class="dropdown-item" href="fpomark.html"><i
+                                                                class="fas fa-leaf"></i> FPO Mark</a>
+                                                        <a class="dropdown-item" href="shops-establishments.html"><i
+                                                                class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                                        <a class="dropdown-item" href="Funding%20Advisory.html"><i
+                                                                class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                                        <a class="dropdown-item" href="cpan.html"><i
+                                                                class="fas fa-id-card"></i> CPAN</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#get-in-touch">Contact</a>
+                    </li>
+                </ul>
+                <a href="#register" class="btn btn-accent1 d-none d-lg-inline-block">Get Started</a>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero" id="hero">
+            <canvas class="particle-canvas" id="particleCanvas"></canvas>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <span class="hero-badge">Modern Partnership</span>
+                        <h1>Limited Liability Partnership (LLP):<br>Flexibility Meets <span
+                                style="color: var(--accent1);">Corporate Security.</span></h1>
+                        <p class="lead">Looking for a structure that offers the flexibility of a partnership and the
+                            protection of a company? An LLP gives entrepreneurs and professionals the perfect blend:
+                            easy management, limited liability, and true credibility.</p>
+                        <a href="#form-section" class="btn btn-accent1">Register Your LLP Today <i
+                                class="fas fa-arrow-right ms-2"></i></a>
+
+                        <div class="hero-trust-points">
+                            <span><i class="fas fa-check-circle"></i> Limited Liability</span>
+                            <span><i class="fas fa-check-circle"></i> Flexible Management</span>
+                            <span><i class="fas fa-check-circle"></i> Tax Efficient</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section foundation-section" id="understanding">
+            <div class="foundation-bg"></div>
+            <div class="container">
+                <div class="foundation-header animate-up">
+                    <span class="section-badge">The Smart Choice</span>
+                    <h2 class="section-title">Why an LLP is Ideal for Collaborative Ventures</h2>
+                    <p class="foundation-subtitle">Unlike a traditional partnership, an LLP shields your personal assets
+                        from business risks. You and your partners can organize profits, management, and contributions
+                        on your own terms—without the unlimited liability that haunts old-school firms.</p>
+                </div>
+
+                <div class="row g-5">
+                    <div class="col-lg-6 animate-up animate-delay-200">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-user-shield"></i></div>
+                            <h3 class="card-title-enhanced">Protection & Structure</h3>
+                            <p class="card-description-enhanced">Enjoy corporate-level benefits with the simplicity of a
+                                partnership.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-shield-alt"></i><span><strong>Limited Liability:</strong> Each
+                                        partner’s personal liability is capped to their agreed contribution in the
+                                        LLP.</span></li>
+                                <li><i class="fas fa-building"></i><span><strong>Separate Legal Entity:</strong> An LLP
+                                        can own property, enter contracts, and sue or be sued in its own name.</span>
+                                </li>
+                                <li><i class="fas fa-wallet"></i><span><strong>No Minimum Capital:</strong> Start your
+                                        LLP with any contribution—money, property, or even know-how.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 animate-up animate-delay-400">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-cogs"></i></div>
+                            <h3 class="card-title-enhanced">Management & Taxation</h3>
+                            <p class="card-description-enhanced">Benefit from an operational structure that is both
+                                flexible and tax-efficient.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-users-cog"></i><span><strong>Flexible Management:</strong> No
+                                        strict rules on board meetings, making it ideal for dynamic, professional
+                                        teams.</span></li>
+                                <li><i class="fas fa-percent"></i><span><strong>Tax Efficiency:</strong> LLP profits are
+                                        taxed at a flat 30%, but there is no Dividend Distribution Tax (DDT) on profit
+                                        sharing.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section" id="benefits">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">The Whole Truth</span>
+                    <h2 class="section-title">Strategic Edge vs. Operational Realities</h2>
+                    <p class="lead text-muted">We ensure you know both sides for a stress-free and transparent
+                        partnership.</p>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-6 animate-up animate-delay-200">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-lightbulb"></i></div>
+                            <h3 class="card-title-enhanced">The Strategic Edge</h3>
+                            <p class="card-description-enhanced">LLPs offer powerful advantages for service-based and
+                                professional firms.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-shield-alt"></i><span><strong>No Personal Risk:</strong> Protects
+                                        your personal savings—creditors cannot touch your assets for LLP debts.</span>
+                                </li>
+                                <li><i class="fas fa-handshake"></i><span><strong>Professional Perception:</strong> An
+                                        LLP status builds instant trust with corporate clients, banks, and
+                                        vendors.</span></li>
+                                <li><i class="fas fa-file-alt"></i><span><strong>Simple Compliance:</strong> Less
+                                        paperwork and fewer statutory requirements compared to a private limited
+                                        company.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 animate-up animate-delay-400">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced"><i class="fas fa-exclamation-triangle"></i></div>
+                            <h3 class="card-title-enhanced">Operational Realities</h3>
+                            <p class="card-description-enhanced">Understanding the limitations and responsibilities is
+                                key to a successful LLP.</p>
+                            <ul class="key-points">
+                                <li><i class="fas fa-users"></i><span><strong>Minimum Two Partners:</strong> An LLP
+                                        cannot be run solo; it requires at least two designated partners at all
+                                        times.</span></li>
+                                <li><i class="fas fa-calendar-check"></i><span><strong>Annual Compliance is a
+                                            Must:</strong> You must file Form 8 (Accounts) and Form 11 (Annual Return)
+                                        every year without fail.</span></li>
+                                <li><i class="fas fa-chart-pie"></i><span><strong>No Equity Investment:</strong> LLPs
+                                        cannot issue shares, making them unsuitable for raising funds from VCs or angel
+                                        investors.</span></li>
+                                <li><i class="fas fa-random"></i><span><strong>Conversion Restrictions:</strong>
+                                        Converting an LLP into a company is possible but involves a formal and sometimes
+                                        lengthy process.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section" id="process" style="background: #f8f9fa;">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Our Process</span>
+                    <h2 class="section-title">Our Clear & Quick LLP Roadmap</h2>
+                    <p class="lead text-muted">We handle the entire process, making it fast, simple, and transparent.
+                    </p>
+                </div>
+                <div class="process-grid">
+                    <div class="process-step animate-up">
+                        <div class="step-number">1</div>
+                        <h3 class="step-title">Partner KYC & DPIN</h3>
+                        <p class="step-description">We collect KYC documents from all partners and apply for the
+                            Designated Partner Identification Number (DPIN).</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">2</div>
+                        <h3 class="step-title">Name Reservation</h3>
+                        <p class="step-description">Submit your proposed LLP names, and we'll file the RUN-LLP form for
+                            approval from the Registrar.</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">3</div>
+                        <h3 class="step-title">Filing FiLLiP Form</h3>
+                        <p class="step-description">We prepare and file the master incorporation form (FiLLiP),
+                            including partner and registered office details.</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">4</div>
+                        <h3 class="step-title">LLP Agreement & Launch</h3>
+                        <p class="step-description">Once incorporated, we draft the crucial LLP Agreement and file it
+                            with the MCA within 30 days.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="register-section" id="form-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 text-center text-content animate-up">
+                        <span class="section-badge"
+                            style="color: white; border-color: rgba(255,255,255,0.3); background: rgba(255,255,255,0.1);">Launch
+                            with Confidence</span>
+                        <h2 class="section-title text-white">Launch Your Partnership with Krystal7</h2>
+                        <p class="lead text-white mb-4">Don’t leave your future to chance—get your LLP set up with zero
+                            hassle and maximum clarity.</p>
+
+                        <div class="simple-benefits mb-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-file-signature text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Simple Compliance</strong><br>Form 8 & 11</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-file-upload text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>MCA Approved</strong><br>FiLLiP Filing</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-user-tie text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Expert Support</strong><br>Full Guidance</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="simple-cta">
+                            <p class="text-light mb-3">
+                                <strong>Book your LLP discovery session today.</strong>
+                            </p>
+                            <p class="text-white-50">
+                                Build your business the right way!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 animate-up">
+                        <div class="register-form" id="register">
+                            <iframe
+                                src="https://forms.zohopublic.in/infokrys1/form/LeadstoCRM/formperma/HLbQOLquMu1GELGnmuqqMeblT8mw570Zgz3rbLG1YU8"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section faq-section" id="faq">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Questions Answered</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="lead text-muted">Everything you need to know about Limited Liability Partnerships.</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 animate-up">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq1" aria-expanded="true">
+                                        1. What is the minimum number of partners for an LLP?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        You need a minimum of two designated partners to form an LLP. At least one of
+                                        them must be a resident of India.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq2">
+                                        2. Is there a minimum capital requirement?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        No, there is no minimum capital contribution required. You can start an LLP with
+                                        any amount of capital, which can be contributed in cash or in kind (like
+                                        property or services).
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq3">
+                                        3. Are foreign partners allowed in an LLP?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, foreign nationals or foreign companies can be partners in an Indian LLP,
+                                        subject to FDI policy. However, it is mandatory to have at least one designated
+                                        partner who is a resident of India.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq4">
+                                        4. Can LLPs raise funds from investors?
+                                    </button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        An LLP cannot issue shares like a company, so it cannot raise equity funding
+                                        from angel investors or venture capitalists. Funding is typically raised through
+                                        partner contributions or debt.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq5">
+                                        5. Are audits compulsory for LLPs?
+                                    </button>
+                                </h2>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        An audit is only mandatory for an LLP if its annual turnover exceeds ₹40 lakh or
+                                        if its total capital contribution exceeds ₹25 lakh in a financial year.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq6">
+                                        6. How is profit taxed in an LLP?
+                                    </button>
+                                </h2>
+                                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The income of an LLP is taxed at a flat rate of 30% (plus surcharge and cess).
+                                        Unlike companies, there is no Dividend Distribution Tax (DDT), and profits
+                                        distributed to partners are not taxed in their hands.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq7">
+                                        7. Can an LLP be converted to a Private Limited Company?
+                                    </button>
+                                </h2>
+                                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, the Companies Act, 2013 allows for the conversion of an LLP into a Private
+                                        Limited Company. It requires meeting certain eligibility criteria and following
+                                        a prescribed legal process.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq8">
+                                        8. What is the compliance calendar for LLPs?
+                                    </button>
+                                </h2>
+                                <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The two main annual filings are the Statement of Accounts and Solvency (Form 8)
+                                        by October 30th and the Annual Return (Form 11) by May 30th every year.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq9">
+                                        9. Is GST registration mandatory for an LLP?
+                                    </button>
+                                </h2>
+                                <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        No, it's not mandatory upon incorporation. GST registration is required only if
+                                        the LLP's annual turnover exceeds the GST threshold (currently ₹20 lakh for
+                                        services and ₹40 lakh for goods) or if it engages in inter-state supply.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq10">
+                                        10. Can an LLP have salaried employees?
+                                    </button>
+                                </h2>
+                                <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, an LLP is a separate legal entity and can hire employees on its payroll,
+                                        enter into employment contracts, and comply with all applicable labor laws just
+                                        like any other business.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faq11">
+                                        11. Can NRIs open an LLP in India?
+                                    </button>
+                                </h2>
+                                <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, Non-Resident Indians (NRIs) can be partners in an LLP. However, the LLP
+                                        must have at least one designated partner who is a resident of India, and all
+                                        investments must comply with RBI and FDI regulations.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <img src="{{ url_for('static', filename='images/l1.jpeg') }}" alt="Krystal7 Footer Logo"
+                        class="footer-logo">
+                    <p class="footer-about">Krystal7 Consultants provides expert business solutions, from incorporation
+                        to full compliance, helping your venture succeed seamlessly.</p>
+                    <div class="footer-social-icons mt-4">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="{{ url_for('index') }}#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="{{ url_for('index') }}#pricing">Pricing</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Services</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="gst-registration.html">GST Registration</a></li>
+                            <li><a href="private-limited-company.html">Company Incorporation</a></li>
+                            <li><a href="#">Trademark Registration</a></li>
+                            <li><a href="#">Accounting Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Contact Info</h5>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-map-marker-alt me-3"></i> Sector
+                                85, Gurugram, Haryana, 122004</li>
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-phone-alt me-3"></i> 9973830035
+                            </li>
+                            <li class="d-flex align-items-center"><i class="fas fa-envelope me-3"></i>
+                                business@krystal7.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 pt-4" style="border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p class="text-muted">&copy; 2025 Krystal7. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const isMobile = window.matchMedia('(max-width: 991px)').matches;
+
+            // Loader
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.classList.add('loaded');
+                setTimeout(() => {
+                    loader.style.display = 'none';
+                }, 300);
+            }, 800);
+
+            // Navbar V3 JavaScript
+            const navbar = document.querySelector('.navbar');
+            if (navbar) {
+                window.addEventListener('scroll', () => {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                });
+            }
+
+            // Smooth scroll for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        const navbarHeight = document.querySelector('.navbar')?.offsetHeight || 0;
+                        const offsetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                    // Close mobile menu if open
+                    const navbarCollapse = document.getElementById('navbarNav');
+                    if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse);
+                        bsCollapse.hide();
+                    }
+                });
+            });
+
+            // Scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('show');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.animate-up').forEach(el => {
+                observer.observe(el);
+            });
+
+            // NEW INTERACTIVE PARTICLE ANIMATION SCRIPT
+            class ParticleSystem {
+                constructor(canvas) {
+                    this.canvas = canvas;
+                    this.ctx = canvas.getContext('2d');
+                    this.particles = [];
+                    this.mouse = { x: undefined, y: undefined, radius: 150 }; // Radius for mouse interaction
+                    this.animationId = null;
+
+                    this.init();
+                    this.bindEvents();
+                    this.animate();
+                }
+
+                init() {
+                    this.resize();
+                    this.createParticles();
+                }
+
+                resize() {
+                    this.canvas.width = this.canvas.offsetWidth;
+                    this.canvas.height = this.canvas.offsetHeight;
+                }
+
+                createParticles() {
+                    const particleCount = Math.floor((this.canvas.width * this.canvas.height) / 10000);
+                    for (let i = 0; i < particleCount; i++) {
+                        this.particles.push({
+                            x: Math.random() * this.canvas.width,
+                            y: Math.random() * this.canvas.height,
+                            vx: (Math.random() - 0.5) * 0.2, // Slow drift
+                            vy: (Math.random() - 0.5) * 0.2,
+                            size: Math.random() * 1.5 + 1,
+                            color: 'rgba(255, 255, 255, 0.7)'
+                        });
+                    }
+                }
+
+                bindEvents() {
+                    window.addEventListener('resize', () => {
+                        this.resize();
+                        this.particles = [];
+                        this.createParticles();
+                    });
+                    const heroSection = document.getElementById('hero');
+                    heroSection.addEventListener('mousemove', (e) => {
+                        const rect = this.canvas.getBoundingClientRect();
+                        this.mouse.x = e.clientX - rect.left;
+                        this.mouse.y = e.clientY - rect.top;
+                    });
+                    heroSection.addEventListener('mouseleave', () => {
+                        this.mouse.x = undefined;
+                        this.mouse.y = undefined;
+                    });
+                }
+
+                animate() {
+                    this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+
+                    this.particles.forEach(p1 => {
+                        // Update & Draw Particle
+                        p1.x += p1.vx;
+                        p1.y += p1.vy;
+
+                        if (p1.x < 0 || p1.x > this.canvas.width) p1.vx *= -1;
+                        if (p1.y < 0 || p1.y > this.canvas.height) p1.vy *= -1;
+
+                        this.ctx.beginPath();
+                        this.ctx.arc(p1.x, p1.y, p1.size, 0, Math.PI * 2);
+                        this.ctx.fillStyle = p1.color;
+                        this.ctx.fill();
+
+                        // Draw lines to mouse
+                        if (this.mouse.x !== undefined) {
+                            const dxMouse = p1.x - this.mouse.x;
+                            const dyMouse = p1.y - this.mouse.y;
+                            const distMouse = Math.sqrt(dxMouse * dxMouse + dyMouse * dyMouse);
+                            if (distMouse < this.mouse.radius) {
+                                this.ctx.beginPath();
+                                this.ctx.moveTo(p1.x, p1.y);
+                                this.ctx.lineTo(this.mouse.x, this.mouse.y);
+                                this.ctx.strokeStyle = `rgba(255, 127, 39, ${1 - distMouse / this.mouse.radius})`;
+                                this.ctx.lineWidth = 0.5;
+                                this.ctx.stroke();
+                            }
+                        }
+
+                        // Draw lines to other nearby particles
+                        for (let j = 0; j < this.particles.length; j++) {
+                            const p2 = this.particles[j];
+                            const dx = p1.x - p2.x;
+                            const dy = p1.y - p2.y;
+                            const distance = Math.sqrt(dx * dx + dy * dy);
+                            if (distance < 120) {
+                                this.ctx.beginPath();
+                                this.ctx.moveTo(p1.x, p1.y);
+                                this.ctx.lineTo(p2.x, p2.y);
+                                this.ctx.strokeStyle = `rgba(255, 255, 255, ${0.4 - distance / 120})`;
+                                this.ctx.lineWidth = 0.3;
+                                this.ctx.stroke();
+                            }
+                        }
+                    });
+
+                    this.animationId = requestAnimationFrame(() => this.animate());
+                }
+            }
+
+            const canvas = document.getElementById('particleCanvas');
+            if (canvas) {
+                new ParticleSystem(canvas);
+            }
+        });
+    </script>
+</body>
+
+</html>

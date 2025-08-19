@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Export Code (IEC) Registration | Krystal7 Consultants</title>
+    
+    <meta name="description" content="Get your Import Export Code (IEC) for global trade. Krystal7 handles IEC registration for customs clearance, bank remittance, and unlocking export benefits. Lifelong validity, no renewals.">
+    <meta name="keywords" content="IEC Registration India, Import Export Code, Export License India, IEC Certificate, DGFT Registration, How to Get IEC, IEC Amendment, IEC Documents, Export Startup India, Global Trade India, IEC for Services, IEC FAQ, Krystal7 IEC, Customs Clearance Code, Import Export India, IEC Charges, IEC Update, IEC for MSME, IEC for Individuals, IEC Online Application">
+    <meta name="author" content="Krystal7 Consultants">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://krystal7.com/services/iec-registration.html">
+    <meta property="og:title" content="Import Export Code (IEC) Registration | Krystal7 Consultants">
+    <meta property="og:description" content="From Local to Global—Start Trading Internationally. Get your mandatory IEC for customs clearance, foreign payments, and global expansion with our expert help.">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/style.css') }}">
+</head>
+<body>
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-panel-left"></div>
+        <div class="loader-panel-right"></div>
+        <div class="loader-content">
+            <div class="loader-company">KRYSTAL7</div>
+            <div class="loader-tagline">Business Solutions Made Simple</div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="{{ url_for('index') }}">
+                <img src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Krystal7 Logo" class="img-fluid">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#about">About</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown d-none d-lg-block desktop-nav-item">
+                        <a class="nav-link dropdown-toggle active" href="#" id="servicesMegaMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <div class="dropdown-menu mega-menu" aria-labelledby="servicesMegaMenu">
+                            <div class="mega-menu-grid">
+                                <div class="mega-menu-column">
+                                    <h6>Incorporation</h6>
+                                    <a class="dropdown-item" href="private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                    <a class="dropdown-item" href="public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                    <a class="dropdown-item" href="llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                    <a class="dropdown-item" href="opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                    <a class="dropdown-item" href="section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                    <a class="dropdown-item" href="foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary in India</a>
+                                    <a class="dropdown-item" href="producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                    <a class="dropdown-item" href="partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                    <a class="dropdown-item" href="Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Registrations</h6>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='gst-registration.html') }}"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='msme-registration.html') }}"><i class="fas fa-industry"></i> MSME</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='FSSAI Registration.html') }}"><i class="fas fa-utensils"></i> FSSAI</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='epfo.html') }}"><i class="fas fa-briefcase"></i> EPFO</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='ESIC.html') }}"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='import-export-code-iec.html') }}"><i class="fas fa-globe-asia"></i> IEC</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='trademark-registration.html') }}"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='Professional Tax (PT) Registration.html') }}"><i class="fas fa-store"></i> PT</a>
+                                    <a class="dropdown-item" href="{{ url_for('service_pages', filename='80g and 12aa.html') }}"><i class="fas fa-hand-holding-heart"></i> 80G and 12AA</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Business Changes</h6>
+                                    <a class="dropdown-item" href="director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                    <a class="dropdown-item" href="Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                    <a class="dropdown-item" href="Change%20in%20Business%20Activity.html"><i class="fas fa-briefcase"></i> Change in Business Activity</a>
+                                    <a class="dropdown-item" href="%22Increase%20in%20authorized%20capita.HTML%22"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                    <a class="dropdown-item" href="Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                    <a class="dropdown-item" href="Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                    <a class="dropdown-item" href="Company%20Dormancy.html"><i class="fas fa-bed"></i> Company Dormancy</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Compliances</h6>
+                                    <a class="dropdown-item" href="Provident%20Fund.html"><i class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-building"></i> Compliances for Companies</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-handshake"></i> Compliances for LLPs</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-file-invoice"></i> Income Tax Returns</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-globe"></i> FEMA Compliances</a>
+                                    <a class="dropdown-item" href="#"><i class="fas fa-book"></i> Accounting and Bookkeeping</a>
+                                </div>
+                                <div class="mega-menu-column">
+                                    <h6>Other Services</h6>
+                                    <a class="dropdown-item" href="startup%20india.html"><i class="fas fa-rocket"></i> Startup India</a>
+                                    <a class="dropdown-item" href="fpomark.html"><i class="fas fa-leaf"></i> FPO Mark</a>
+                                    <a class="dropdown-item" href="shops-establishments.html"><i class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                    <a class="dropdown-item" href="Funding%20Advisory.html"><i class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                    <a class="dropdown-item" href="cpan.html"><i class="fas fa-id-card"></i> CPAN</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+    
+                    <li class="nav-item d-lg-none mobile-accordion">
+                         <div class="accordion" id="services-accordion-main">
+                             <div class="accordion-item">
+                                 <h2 class="accordion-header" id="heading-services">
+                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-services" aria-expanded="false" aria-controls="collapse-services">
+                                         Services
+                                     </button>
+                                 </h2>
+                                 <div id="collapse-services" class="accordion-collapse collapse" aria-labelledby="heading-services" data-bs-parent="#services-accordion-main">
+                                     <div class="accordion-body-nested">
+                                         <div class="accordion" id="services-accordion-level2">
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-incorporation">Incorporation</button></h2>
+                                                 <div id="collapse-incorporation" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="private-limited-company.html"><i class="fas fa-building"></i> Private Limited Company</a>
+                                                         <a class="dropdown-item" href="public-limited-company.html"><i class="fas fa-building"></i> Public Limited Company</a>
+                                                         <a class="dropdown-item" href="llp-registration.html"><i class="fas fa-handshake"></i> Limited Liability Partnership</a>
+                                                         <a class="dropdown-item" href="opc-registration.html"><i class="fas fa-user"></i> One Person Company</a>
+                                                         <a class="dropdown-item" href="section-8-company.html"><i class="fas fa-heart"></i> Section 8 Company</a>
+                                                         <a class="dropdown-item" href="foreign-subsidiary.html"><i class="fas fa-globe"></i> Foreign Subsidiary</a>
+                                                         <a class="dropdown-item" href="producer-company.html"><i class="fas fa-tractor"></i> Producer Company</a>
+                                                         <a class="dropdown-item" href="partnership-firm.html"><i class="fas fa-users"></i> Partnership Firm</a>
+                                                         <a class="dropdown-item" href="Sole-Proprietorship.html"><i class="fas fa-user-tie"></i> Sole Proprietorship</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-registrations">Business Registrations</button></h2>
+                                                 <div id="collapse-registrations" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="gst-registration.html"><i class="fas fa-file-invoice-dollar"></i> GST</a>
+                                                         <a class="dropdown-item" href="msme-registration.html"><i class="fas fa-industry"></i> MSME</a>
+                                                         <a class="dropdown-item" href="FSSAI%20Registration.html"><i class="fas fa-utensils"></i> FSSAI</a>
+                                                         <a class="dropdown-item" href="epfo.html"><i class="fas fa-briefcase"></i> EPFO</a>
+                                                         <a class="dropdown-item" href="ESIC.html"><i class="fas fa-shield-alt"></i> ESIC</a>
+                                                         <a class="dropdown-item" href="Import%20Export%20Code%20(IEC).html"><i class="fas fa-globe-asia"></i> IEC</a>
+                                                         <a class="dropdown-item" href="trademark-registration.html"><i class="fas fa-trademark"></i> Trade Mark</a>
+                                                         <a class="dropdown-item" href="Professional%20Tax%20(PT)%20Registration.html"><i class="fas fa-store"></i> PT</a>
+                                                         <a class="dropdown-item" href="80g-12a-registration.html"><i class="fas fa-hand-holding-heart"></i> 80G & 12AA</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-changes">Business Changes</button></h2>
+                                                 <div id="collapse-changes" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="director-change.html"><i class="fas fa-user-plus"></i> Director Change</a>
+                                                         <a class="dropdown-item" href="Change%20of%20Legal%20Name.html"><i class="fas fa-signature"></i> Change of Legal Name</a>
+                                                         <a class="dropdown-item" href="Change%20in%20Business%20Activity.html"><i class="fas fa-briefcase"></i> Change in Business Activity</a>
+                                                         <a class="dropdown-item" href="%22Increase%20in%20authorized%20capita.HTML%22"><i class="fas fa-coins"></i> Authorised Capital Change</a>
+                                                         <a class="dropdown-item" href="Increase%20in%20Paid-up%20Capital.html"><i class="fas fa-money-bill-wave"></i> Paid-up Capital Change</a>
+                                                         <a class="dropdown-item" href="Share%20Transfer.html"><i class="fas fa-exchange-alt"></i> Share Transfer</a>
+                                                         <a class="dropdown-item" href="Company%20Dormancy.html"><i class="fas fa-bed"></i> Company Dormancy</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                             <div class="accordion-item">
+                                                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-compliances">Compliances & More</button></h2>
+                                                 <div id="collapse-compliances" class="accordion-collapse collapse" data-bs-parent="#services-accordion-level2">
+                                                     <div class="accordion-body-nested">
+                                                         <a class="dropdown-item" href="Provident%20Fund.html"><i class="fas fa-piggy-bank"></i> Provident Fund</a>
+                                                         <a class="dropdown-item" href="startup%20india.html"><i class="fas fa-rocket"></i> Startup India</a>
+                                                         <a class="dropdown-item" href="fpomark.html"><i class="fas fa-leaf"></i> FPO Mark</a>
+                                                         <a class="dropdown-item" href="shops-establishments.html"><i class="fas fa-store-alt"></i> Shops & Establishments</a>
+                                                         <a class="dropdown-item" href="Funding%20Advisory.html"><i class="fas fa-lightbulb"></i> Funding Advisory</a>
+                                                         <a class="dropdown-item" href="cpan.html"><i class="fas fa-id-card"></i> CPAN</a>
+                                                     </div>
+                                                 </div>
+                                             </div>
+                                         </div>
+                                     </div>
+                                 </div>
+                             </div>
+                        </div>
+                    </li>
+    
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('index') }}#get-in-touch">Contact</a>
+                    </li>
+                </ul>
+                <a href="#register" class="btn btn-accent1 d-none d-lg-inline-block">Get Started</a>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="hero" id="hero">
+            <canvas class="particle-canvas" id="particleCanvas"></canvas>
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <span class="hero-badge">DGFT Registration</span>
+                        <h1>Import Export Code (IEC) Registration:<br>Open the <span style="color: var(--accent1);">World to Your Business.</span></h1>
+                        <p class="lead">If you want to export goods or services from India—or import products for your business—an IEC (Import Export Code) is your first, non-negotiable step. It's mandatory for clearing customs, getting payments from abroad, and building global partnerships.</p>
+                        <a href="#form-section" class="btn btn-accent1">Get Your IEC Now <i class="fas fa-arrow-right ms-2"></i></a>
+                        
+                        <div class="hero-trust-points">
+                            <span><i class="fas fa-check-circle"></i> Customs Clearance</span>
+                            <span><i class="fas fa-check-circle"></i> Bank Remittance</span>
+                            <span><i class="fas fa-check-circle"></i> Lifelong Validity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section foundation-section" id="understanding">
+            <div class="foundation-bg"></div>
+            <div class="container">
+                <div class="foundation-header animate-up">
+                    <span class="section-badge">The Gateway</span>
+                    <h2 class="section-title">Why IEC is Your Gateway to Global Trade</h2>
+                    <p class="foundation-subtitle">No IEC, no exports. No IEC, no imports. It's that simple. From MSMEs to startups, manufacturers to consultants, IEC is the baseline for dealing with customs, banks, and international clients. One code, lifelong validity, and you're open for business in every country worldwide.</p>
+                </div>
+                
+                <div class="row g-5">
+                    <div class="col-lg-6 animate-up animate-delay-200">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced">
+                                <i class="fas fa-globe-asia"></i>
+                            </div>
+                            <h3 class="card-title-enhanced">Strategic Edge</h3>
+                            <p class="card-description-enhanced">An IEC isn't just a number; it's a strategic key that unlocks your business's global potential.</p>
+                            
+                            <ul class="key-points">
+                                <li>
+                                    <i class="fas fa-store"></i>
+                                    <span><strong>Access to Global Markets:</strong> Sell on Amazon Global, Alibaba, or any international platform.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-gift"></i>
+                                    <span><strong>Unlock Incentives:</strong> Access export schemes (MEIS, SEIS, RoDTEP), export finance, and government benefits.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-cogs"></i>
+                                    <span><strong>Smooth Operations:</strong> Customs, banks, and DGFT all require IEC for seamless paperwork.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-infinity"></i>
+                                    <span><strong>One-time Registration:</strong> Get it once—it's valid for life with no renewal needed.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6 animate-up animate-delay-400">
+                        <div class="enhanced-card">
+                            <div class="card-icon-enhanced">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <h3 class="card-title-enhanced">Operational Realities</h3>
+                            <p class="card-description-enhanced">Complying with IEC requirements is essential for uninterrupted international trade operations.</p>
+                            
+                            <ul class="key-points">
+                                <li>
+                                    <i class="fas fa-ban"></i>
+                                    <span><strong>No Export Without IEC:</strong> No legal shipment, payment, or documentation without it.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-id-card"></i>
+                                    <span><strong>KYC & Documentation:</strong> PAN, address proof, bank certificate, and digital signature required.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-link"></i>
+                                    <span><strong>Linked to PAN & GST:</strong> All details must be promptly updated in IEC and match your GST profile.</span>
+                                </li>
+                                <li>
+                                    <i class="fas fa-pen"></i>
+                                    <span><strong>Business Amendments:</strong> Address, ownership, or business changes require IEC amendment.</span>
+                                </li>
+                                 <li>
+                                    <i class="fas fa-undo"></i>
+                                    <span><strong>Surrender if Not Used:</strong> If you close your export/import business, the IEC must be formally cancelled online.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section" id="process" style="background: #f8f9fa;">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Our Roadmap</span>
+                    <h2 class="section-title">IEC Registration Roadmap</h2>
+                    <p class="lead text-muted">How Krystal7 gets you export-ready in 4 simple steps.</p>
+                </div>
+                <div class="process-grid">
+                    <div class="process-step animate-up">
+                        <div class="step-number">1</div>
+                        <h3 class="step-title">Document Preparation</h3>
+                        <p class="step-description">Provide your PAN, address proof, and bank details. We'll verify everything for accuracy to ensure a flawless application.</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">2</div>
+                        <h3 class="step-title">Application Filing</h3>
+                        <p class="step-description">We handle the end-to-end online application on the DGFT portal, including DSC validation and submission.</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">3</div>
+                        <h3 class="step-title">DGFT Coordination</h3>
+                        <p class="step-description">Our team manages the entire process, including responding to any queries from DGFT to ensure smooth approval.</p>
+                    </div>
+                    <div class="process-step animate-up">
+                        <div class="step-number">4</div>
+                        <h3 class="step-title">Receive Your IEC</h3>
+                        <p class="step-description">Get your digital IEC certificate, typically within 1-3 working days. You are now officially ready for global trade.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section" id="benefits">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Why Choose Us</span>
+                    <h2 class="section-title">Benefits of Our Expertise</h2>
+                    <p class="lead text-muted">Professional service with guaranteed results</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon">
+                                <i class="fas fa-door-open"></i>
+                            </div>
+                            <h4 class="card-title">Access Global Markets</h4>
+                            <p class="card-description">Sell on international platforms like Amazon Global or Alibaba and reach customers in every corner of the world.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <h4 class="card-title">Unlock Incentives</h4>
+                            <p class="card-description">Gain access to government export schemes like RoDTEP, export finance, and other crucial benefits for exporters.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon">
+                                <i class="fas fa-file-signature"></i>
+                            </div>
+                            <h4 class="card-title">Guaranteed Customs Clearance</h4>
+                            <p class="card-description">Your IEC is the key document required for all shipments—export or import—across Indian ports and airports.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3 animate-up">
+                        <div class="modern-card">
+                            <div class="card-icon">
+                                <i class="fas fa-infinity"></i>
+                            </div>
+                            <h4 class="card-title">Zero Compliance Hassle</h4>
+                            <p class="card-description">Enjoy a one-time registration with lifelong validity. No annual filings or cumbersome renewals required.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="register-section" id="form-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 text-center text-content animate-up">
+                        <span class="section-badge" style="color: white; border-color: rgba(255,255,255,0.3); background: rgba(255,255,255,0.1);">Get Started Today</span>
+                        <h2 class="section-title text-white">Go Global Without Hassle</h2>
+                        <p class="lead text-white mb-4">Get your IEC in days, not weeks. Krystal7 guarantees smooth paperwork, digital submission, and after-registration support—so your business never misses a single export or import order.</p>
+                        
+                        <div class="simple-benefits mb-4">
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-clock text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Quick Process</strong><br>1-3 Days</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-shield-alt text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>100% Compliant</strong><br>DGFT Approved</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="simple-benefit">
+                                        <i class="fas fa-users text-warning mb-2"></i>
+                                        <p class="text-light mb-0"><strong>Expert Team</strong><br>Dedicated Support</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="simple-cta">
+                            <p class="text-light mb-3">
+                                <strong>Book your IEC strategy session now and launch your international journey!</strong>
+                            </p>
+                            <p class="text-white-50">
+                                Fill the form for a free consultation!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 animate-up">
+                        <div class="register-form" id="register">
+                            <iframe src="https://forms.zohopublic.in/infokrys1/form/LeadstoCRM/formperma/HLbQOLquMu1GELGnmuqqMeblT8mw570Zgz3rbLG1YU8"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="service-section faq-section" id="faq">
+            <div class="container">
+                <div class="text-center mb-5 animate-up">
+                    <span class="section-badge">Questions Answered</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="lead text-muted">Everything you need to know about IEC Registration</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 animate-up">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true">
+                                        1. Who needs IEC registration?
+                                    </button>
+                                </h2>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Any business or individual planning to export goods or services from India, or import them into India, requires an IEC.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                        2. Can IEC be used for both imports and exports?
+                                    </button>
+                                </h2>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, a single Import Export Code is sufficient for both importing and exporting activities.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                        3. What documents are needed for IEC?
+                                    </button>
+                                </h2>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The primary documents are the PAN card of the business/individual, proof of business address, a cancelled cheque or bank certificate, incorporation document (for firms), and a Digital Signature Certificate (DSC).
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                        4. How long is IEC valid?
+                                    </button>
+                                </h2>
+                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        IEC comes with lifetime validity. There is no need for renewal. However, you must ensure your business details on the IEC are always up-to-date.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                        5. Is GST mandatory for IEC?
+                                    </button>
+                                </h2>
+                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        No, GST registration is not mandatory to obtain an IEC. However, for businesses that are registered under GST, their details must match the details on the IEC portal.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                                        6. How long does IEC registration take?
+                                    </button>
+                                </h2>
+                                <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        If all documents are in order and the DSC is active, the registration process is very quick, typically taking only 1 to 3 working days.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+                                        7. Can I change my IEC details?
+                                    </button>
+                                </h2>
+                                <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, any changes to your address, email, contact number, or business constitution can be updated online on the DGFT portal almost instantly.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+                                        8. Can one IEC be used for multiple branches/units?
+                                    </button>
+                                </h2>
+                                <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, one IEC is linked to a single PAN. It can be used for all branches or business units operating under that same legal entity and PAN.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
+                                        9. Is there any annual compliance for IEC?
+                                    </button>
+                                </h2>
+                                <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        There are no annual filings or returns for an IEC. The only compliance is to keep your details updated electronically every year and to surrender the IEC if you cease import/export activities.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
+                                        10. What are the government fees for IEC?
+                                    </button>
+                                </h2>
+                                <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        The government fee for a new IEC application or for any amendment is a one-time payment of ₹500 (as of 2024).
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">
+                                        11. Can a service exporter (IT, consulting) get IEC?
+                                    </button>
+                                </h2>
+                                <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes, an IEC is mandatory even for the export of services to foreign clients, as it is required for receiving foreign remittances and claiming benefits under service export schemes.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <img src="{{ url_for('static', filename='images/l1.jpeg') }}" alt="Krystal7 Footer Logo" class="footer-logo">
+                    <p class="footer-about">Krystal7 Consultants provides expert business solutions, from incorporation to full compliance, helping your venture succeed seamlessly.</p>
+                    <div class="footer-social-icons mt-4">
+                        <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <div class="footer-links">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="{{ url_for('index') }}#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="{{ url_for('index') }}#pricing">Pricing</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Services</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="gst-registration.html">GST Registration</a></li>
+                            <li><a href="private-limited-company.html">Company Incorporation</a></li>
+                            <li><a href="#">Trademark Registration</a></li>
+                            <li><a href="#">Accounting Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <div class="footer-links">
+                        <h5>Contact Info</h5>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-map-marker-alt me-3"></i> Sector 85, Gurugram, Haryana, 122004</li>
+                            <li class="d-flex align-items-center mb-2"><i class="fas fa-phone-alt me-3"></i> 9973830035</li>
+                            <li class="d-flex align-items-center"><i class="fas fa-envelope me-3"></i> business@krystal7.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 pt-4" style="border-top: 1px solid rgba(255, 255, 255, 0.1);">
+                <p class="text-muted">&copy; 2025 Krystal7. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const isMobile = window.matchMedia('(max-width: 991.98px)').matches;
+            
+            // FIXED Loader Logic
+            const loaderWrapper = document.getElementById('loader');
+            
+            // Force hide loader after a maximum time regardless of other conditions
+            const maxLoaderTime = 800; // 0.8 seconds max
+            
+            function hideLoader() {
+                if (loaderWrapper) {
+                    loaderWrapper.classList.add('loaded');
+                    setTimeout(() => {
+                        loaderWrapper.style.display = 'none';
+                    }, 300);
+                }
+            }
+            
+            // Hide loader after animation completes or max time
+            setTimeout(hideLoader, maxLoaderTime);
+
+            // Navbar Scroll Effect
+            const navbar = document.querySelector('.navbar');
+            const handleScroll = () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            };
+            window.addEventListener('scroll', handleScroll, { passive: true });
+            handleScroll();
+            
+            // MOBILE NAVBAR LOGIC - ENHANCED
+            const navbarCollapse = document.getElementById('navbarNav');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            const navbarOverlay = document.querySelector('.navbar-overlay');
+
+            if (navbarToggler && navbarCollapse) {
+                // Enhanced show/hide logic
+                navbarCollapse.addEventListener('show.bs.collapse', function () {
+                    document.body.classList.add('mobile-nav-active');
+                    // Store current scroll position
+                    document.body.dataset.scrollY = window.scrollY;
+                    document.body.style.top = `-${window.scrollY}px`;
+                });
+
+                navbarCollapse.addEventListener('hide.bs.collapse', function () {
+                    document.body.classList.remove('mobile-nav-active');
+                    // Restore scroll position
+                    const scrollY = document.body.dataset.scrollY;
+                    document.body.style.top = '';
+                    window.scrollTo(0, parseInt(scrollY || '0'));
+                });
+
+                // Enhanced overlay click handling
+                if (navbarOverlay) {
+                    navbarOverlay.addEventListener('click', function() {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                        bsCollapse.hide();
+                    });
+                }
+                
+                // Close menu on window resize
+                window.addEventListener('resize', function() {
+                    if (window.innerWidth > 991) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                        if (bsCollapse && navbarCollapse.classList.contains('show')) {
+                            bsCollapse.hide();
+                        }
+                    }
+                });
+            }
+            
+            // Enhanced smooth scroll with better mobile handling
+            document.querySelectorAll('a[href^="#"], .mobile-accordion .dropdown-item').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    // Don't interfere with accordion toggles
+                    if (this.dataset.bsToggle === 'collapse') return;
+                    
+                    const targetId = this.getAttribute('href');
+                    
+                    if (!targetId || targetId.startsWith('services/')) {
+                        // External link, close menu and navigate
+                        if (document.body.classList.contains('mobile-nav-active')) {
+                            const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                            bsCollapse.hide();
+                        }
+                        return;
+                    }
+
+                    e.preventDefault();
+                    
+                    // Close mobile menu first
+                    if (document.body.classList.contains('mobile-nav-active')) {
+                        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse) || new bootstrap.Collapse(navbarCollapse, { toggle: false });
+                        bsCollapse.hide();
+                        
+                        // Wait for menu to close before scrolling
+                        setTimeout(() => {
+                            performScroll(targetId);
+                        }, 400);
+                    } else {
+                        performScroll(targetId);
+                    }
+                });
+            });
+
+            function performScroll(targetId) {
+                if (targetId === '#') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                } else {
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const offsetPosition = target.getBoundingClientRect().top + window.pageYOffset - navbarHeight - 20;
+                        window.scrollTo({
+                            top: Math.max(0, offsetPosition),
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            }
+
+            // Animation on Scroll
+            if (!isMobile) {
+                const animateElements = document.querySelectorAll('.animate-up');
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('show');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                animateElements.forEach(element => observer.observe(element));
+            } else {
+                document.querySelectorAll('.animate-up').forEach(el => el.classList.add('show'));
+            }
+            
+            // NEW INTERACTIVE PARTICLE ANIMATION SCRIPT
+            class ParticleSystem {
+                constructor(canvas) {
+                    this.canvas = canvas;
+                    this.ctx = canvas.getContext('2d');
+                    this.particles = [];
+                    this.mouse = { x: undefined, y: undefined, radius: 150 }; // Radius for mouse interaction
+                    this.animationId = null;
+                    
+                    this.init();
+                    this.bindEvents();
+                    this.animate();
+                }
+                
+                init() {
+                    this.resize();
+                    this.createParticles();
+                }
+                
+                resize() {
+                    this.canvas.width = this.canvas.offsetWidth;
+                    this.canvas.height = this.canvas.offsetHeight;
+                }
+                
+                createParticles() {
+                    const particleCount = Math.floor((this.canvas.width * this.canvas.height) / 10000);
+                    for (let i = 0; i < particleCount; i++) {
+                        this.particles.push({
+                            x: Math.random() * this.canvas.width,
+                            y: Math.random() * this.canvas.height,
+                            vx: (Math.random() - 0.5) * 0.2, // Slow drift
+                            vy: (Math.random() - 0.5) * 0.2,
+                            size: Math.random() * 1.5 + 1,
+                            color: 'rgba(255, 255, 255, 0.7)'
+                        });
+                    }
+                }
+                
+                bindEvents() {
+                    window.addEventListener('resize', () => {
+                        this.resize();
+                        this.particles = [];
+                        this.createParticles();
+                    });
+                    const heroSection = document.getElementById('hero');
+                    heroSection.addEventListener('mousemove', (e) => {
+                        const rect = this.canvas.getBoundingClientRect();
+                        this.mouse.x = e.clientX - rect.left;
+                        this.mouse.y = e.clientY - rect.top;
+                    });
+                     heroSection.addEventListener('mouseleave', () => {
+                        this.mouse.x = undefined;
+                        this.mouse.y = undefined;
+                    });
+                }
+                
+                animate() {
+                    this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+                    
+                    this.particles.forEach(p1 => {
+                        // Update & Draw Particle
+                        p1.x += p1.vx;
+                        p1.y += p1.vy;
+                        
+                        if (p1.x < 0 || p1.x > this.canvas.width) p1.vx *= -1;
+                        if (p1.y < 0 || p1.y > this.canvas.height) p1.vy *= -1;
+                        
+                        this.ctx.beginPath();
+                        this.ctx.arc(p1.x, p1.y, p1.size, 0, Math.PI * 2);
+                        this.ctx.fillStyle = p1.color;
+                        this.ctx.fill();
+
+                        // Draw lines to mouse
+                        if (this.mouse.x !== undefined) {
+                            const dxMouse = p1.x - this.mouse.x;
+                            const dyMouse = p1.y - this.mouse.y;
+                            const distMouse = Math.sqrt(dxMouse * dxMouse + dyMouse * dyMouse);
+                            if (distMouse < this.mouse.radius) {
+                                this.ctx.beginPath();
+                                this.ctx.moveTo(p1.x, p1.y);
+                                this.ctx.lineTo(this.mouse.x, this.mouse.y);
+                                this.ctx.strokeStyle = `rgba(255, 127, 39, ${1 - distMouse / this.mouse.radius})`;
+                                this.ctx.lineWidth = 0.5;
+                                this.ctx.stroke();
+                            }
+                        }
+
+                        // Draw lines to other nearby particles
+                        for (let j = 0; j < this.particles.length; j++) {
+                            const p2 = this.particles[j];
+                            const dx = p1.x - p2.x;
+                            const dy = p1.y - p2.y;
+                            const distance = Math.sqrt(dx * dx + dy * dy);
+                            if (distance < 120) {
+                                this.ctx.beginPath();
+                                this.ctx.moveTo(p1.x, p1.y);
+                                this.ctx.lineTo(p2.x, p2.y);
+                                this.ctx.strokeStyle = `rgba(255, 255, 255, ${0.4 - distance / 120})`;
+                                this.ctx.lineWidth = 0.3;
+                                this.ctx.stroke();
+                            }
+                        }
+                    });
+                    
+                    this.animationId = requestAnimationFrame(() => this.animate());
+                }
+            }
+            
+            const canvas = document.getElementById('particleCanvas');
+            if (canvas) {
+                new ParticleSystem(canvas);
+            }
+        });
+    </script>
+</body>
+</html>
